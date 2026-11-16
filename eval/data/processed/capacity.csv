@@ -1,0 +1,15 @@
+sut,N,kind,equal,real_path_updates,revocation,reverted,revert_reason
+S2,16,q11_cross_check,True,16,,,
+S2,256,q11_cross_check,True,256,,,
+S1,16,q11_cross_check,True,16,,,
+S1,256,q11_cross_check,True,256,,,
+S5,16,q11_cross_check,True,16,,,
+S5,256,q11_cross_check,True,256,,,
+S4,1,q11_cross_check,True,1,,,
+S4,16,q11_cross_check,True,16,,,
+S4,256,q11_cross_check,True,256,,,
+S4,1024,q11_cross_check,True,1024,,,
+S4,4094,q11_cross_check,True,4094,,,
+S4,4094,capacity_check,,,4095,True,VM Exception while processing transaction: reverted with custom error 'RegistryFull()'
+S3,16,q11_cross_check,True,16,,,
+S3,256,q11_cross_check,True,256,,,

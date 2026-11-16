@@ -1,81 +1,496 @@
-sut,N,case,expected,outcome,revert_reason,gas_used,tx_hash,pass
-S2,1,revoked_handle_honest_opening,ok=false,ok=false,,179403,0xde7b1156a46f8c3b271e6ef02fbdef747c572652b56af0ab67d2bb134b4bbc82,True
-S2,1,revoked_handle_claim_y1,ok=false,ok=false,,179404,0x050da5c687be74fc313c2f8f7961bd84443edf667c3aa974fabe52eba2b6e73b,True
-S2,1,tampered_witness,ok=false,ok=false,,179788,0x8c367746701e55be2eb37e2cd29d01724f9927cfa65d7c072abaf2a8ba931f81,True
-S2,1,wrong_y,ok=false,ok=false,,179776,0x47ac0052e7db0d7ba73cc240efcc25aa0b0676cf39a537264e8866682557431c,True
-S2,1,non_canonical_z,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
-S2,1,non_canonical_y,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
-S2,1,witness_not_on_curve,revert PrecompileFailed,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x000000000000000000000000000000000000000C"")'",,,True
-S2,1,wrong_commitment,ok=false,ok=false,,179776,0x57769b83d523887b385c3939d34b18bdfaff0c067ed41e8b8df3dde1396b33a2,True
-S2,1,stale_commitment,ok=false,ok=false,,179776,0xb5309d1811e3a4b32a42fa5c3093b772a3ce8658b21176605f22d952c1ada46e,True
-S2,16,revoked_handle_honest_opening,ok=false,ok=false,,179415,0xb123e95ccaebf34bfefd21f33bb81d2ace4665c9701c3c753dc2252d426a8b2d,True
-S2,16,revoked_handle_claim_y1,ok=false,ok=false,,179416,0x47e7bead6b36ac225cad3e97e8e07b85595c5f97d06aa4a82ef86c33f5bcb40e,True
-S2,16,tampered_witness,ok=false,ok=false,,179776,0x6964db640faad1d8f40524ee2cd19da261cd02998538553b1f426e30c880a82b,True
-S2,16,wrong_y,ok=false,ok=false,,179776,0xaf310762d0cbc3b88252d432f59cef4ecb04d0dadb866f337f690ebd492993db,True
-S2,16,non_canonical_z,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
-S2,16,non_canonical_y,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
-S2,16,witness_not_on_curve,revert PrecompileFailed,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x000000000000000000000000000000000000000C"")'",,,True
-S2,16,wrong_commitment,ok=false,ok=false,,179776,0xc6e014e04b4433b20b86924b2afefc61359b598eccf32e3526a82d7be4fdf532,True
-S2,16,stale_commitment,ok=false,ok=false,,179788,0xc5f394488627b9de34fa198c17805bd08ccca50c56eb683d32f258d5257a8004,True
-S2,256,revoked_handle_honest_opening,ok=false,ok=false,,179403,0xde008699d0d92ad54c77b90f3b688f5350d4f8ecd5f949484b9343f631cb45e6,True
-S2,256,revoked_handle_claim_y1,ok=false,ok=false,,179404,0x272d54fad13fbc7874057d492bbbd5a426e4f8d6d3e5aed9a87141a5c8366be3,True
-S2,256,tampered_witness,ok=false,ok=false,,179788,0xc071c09621e5b4e62cc81a72dc776962cef1dff262958a23772da2d6274cc064,True
-S2,256,wrong_y,ok=false,ok=false,,179764,0xee9788d269de35c9581bc3d14305d84517596cfc0c4ff6339f016839e294fc85,True
-S2,256,non_canonical_z,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
-S2,256,non_canonical_y,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
-S2,256,witness_not_on_curve,revert PrecompileFailed,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x000000000000000000000000000000000000000C"")'",,,True
-S2,256,wrong_commitment,ok=false,ok=false,,179764,0x3cb1b232bde44bf155a8483520f493ad9b02fe65f62d3267f808591fa71465c6,True
-S2,256,stale_commitment,ok=false,ok=false,,179788,0x7e4a247709af334051bc47d57383c640c6ff0e450b7d01e19edc0691c173ea73,True
-S2,1024,revoked_handle_honest_opening,ok=false,ok=false,,179415,0x235deda91e01f7039ebdd97322497c97507862e875162ecee0f898116f073f2e,True
-S2,1024,revoked_handle_claim_y1,ok=false,ok=false,,179416,0x036c1b6f41121c79de40d43a85aa10cd261fae5f0e4ccf591b77b7af42a09046,True
-S2,1024,tampered_witness,ok=false,ok=false,,179788,0x81685eebac5df1c75840e4465e95552b181b1d825861df3b1bb94d0237d52317,True
-S2,1024,wrong_y,ok=false,ok=false,,179788,0x57d29bd124811b66f535ce6215abe5cfed8c7895e844d48df130447eb65bfffc,True
-S2,1024,non_canonical_z,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
-S2,1024,non_canonical_y,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
-S2,1024,witness_not_on_curve,revert PrecompileFailed,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x000000000000000000000000000000000000000C"")'",,,True
-S2,1024,wrong_commitment,ok=false,ok=false,,179788,0xd161b18048826b2e0f79465599f4063deffb733823aa7343787940fc66771e62,True
-S2,1024,stale_commitment,ok=false,ok=false,,179776,0x48cbfecb9a4c0444ebc47855572e3b847191783a3dea640c398201a5987857bb,True
-S2,4094,revoked_handle_honest_opening,ok=false,ok=false,,179415,0xf8199ea09e8f31c9b4c5670de9b7d73d7f7eeeadef4c2dc2af5b5100fcf76568,True
-S2,4094,revoked_handle_claim_y1,ok=false,ok=false,,179416,0x04c28f51301687756d608293f639995d178e68372d1115355b49d59f68560521,True
-S2,4094,tampered_witness,ok=false,ok=false,,179764,0xe2b0ee28794e05fdd14ffd4cbd4c8230a36ca56621465d9c4b0f8dac7a54e224,True
-S2,4094,wrong_y,ok=false,ok=false,,179764,0x66295054f38e562aa1bdeb7d0c7ab725450759f93eddbd09fd19dfa26cba4983,True
-S2,4094,non_canonical_z,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
-S2,4094,non_canonical_y,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
-S2,4094,witness_not_on_curve,revert PrecompileFailed,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x000000000000000000000000000000000000000C"")'",,,True
-S2,4094,wrong_commitment,ok=false,ok=false,,179764,0x636dc7591eb64f602fcd7626445de3fba0b0195df39503307deed268da8ca47e,True
-S2,4094,stale_commitment,ok=false,ok=false,,179788,0x293e8811b25acbaf251080b0c6720dab7ee8df9474d45fc2b4621dacd165c7f0,True
-S1,1,revoked_handle_neighbour_leaf,ok=false,ok=false,,26020,0x6ce9e237587cd3319d9df527ba82b0a11cbc8915c45f20eb80f94be9212969e7,True
-S1,1,revoked_handle_dummy_proof,ok=false,ok=false,,28169,0xcd31920370c80f09f0914baa6d6bc5b2e7ceac32732e36c50b81cb999ec5af61,True
-S1,1,id_outside_claimed_gap,ok=false,ok=false,,26770,0x778705b0d8ae3e272ba65a1eb10ccaedfb8938b1ed76fcc0f49a6897a04a49c7,True
-S1,1,tampered_sibling,ok=false,ok=false,,28927,0xc95dd083b1f2860e2322a7b71510e19a00473fac69d75071accde5c0f19d0ed4,True
-S1,1,id_out_of_domain,ok=false,ok=false,,26740,0xf5652fe84904708667043ef3079637b5e2e6cab1cdee146cc8bb686224ec927c,True
-S1,1,wrong_root,ok=false,ok=false,,28927,0xe57aabcdb4ddb3080cede7cbca9e5a4ae3e56ec3c63af274ca3d0fa51a3253e4,True
-S1,1,stale_root,ok=false,ok=false,,28927,0x82332bbc6d8bd9288baea38871d364a3b78cfc6a7dc0736e3367fa02f01239ef,True
-S1,16,revoked_handle_neighbour_leaf,ok=false,ok=false,,31140,0x03fc1ce217dff43d7faa6ee41dd5705b2d16a6e0bdd50aaadd34ff1041a00b82,True
-S1,16,revoked_handle_dummy_proof,ok=false,ok=false,,28169,0xd0d0651fb4019c22b4a8311f10d4230a2a5e2f797fef5794d5f36d42a3c0c4fe,True
-S1,16,id_outside_claimed_gap,ok=false,ok=false,,26740,0x382e7db8194def66d192cc18b1a46114952926cfcc9e015fcf9a5ceac54d7211,True
-S1,16,tampered_sibling,ok=false,ok=false,,28925,0xe4e9bafe595e709ecc31ea5026cff0d01844ca999546723d8ac358d2895d757d,True
-S1,16,id_out_of_domain,ok=false,ok=false,,26740,0x47a3425d84d36850f9477d1a21fe9786f8cb263468433414aae0357acd53ae98,True
-S1,16,wrong_root,ok=false,ok=false,,28925,0x55dda9a5417f5e29e6672e016a302be85f1b5002798efb447a3f927258b70b72,True
-S1,16,stale_root,ok=false,ok=false,,32261,0xfa05eff2ba039bc2dd33316b1fcc3f9c3893cf81f557a1b2cc79d56c47c818b8,True
-S1,256,revoked_handle_neighbour_leaf,ok=false,ok=false,,37070,0x28f70bbf1f0d5cc494ba6410fa188eca4afd93bd9a7ffb882c9ce33572990c52,True
-S1,256,revoked_handle_dummy_proof,ok=false,ok=false,,31701,0x41cccf024e76086ec9f903958379048f0554be42fc6926e527f174841bffe1be,True
-S1,256,id_outside_claimed_gap,ok=false,ok=false,,37190,0x8bdf3643f612f3c2917575021621835afc9b2087daab1b7e9c9509fa8f40327b,True
-S1,256,tampered_sibling,ok=false,ok=false,,37190,0x724c8a8c9fab7289c642c87cec999301e8c771df0f441dad18a9b466eea7ea26,True
-S1,256,id_out_of_domain,ok=false,ok=false,,36950,0xbf82ff4a31a7a791dfeb57d1fb973c517ca54361c62d6f07cd45c11f81f951da,True
-S1,256,wrong_root,ok=false,ok=false,,37190,0x5abf7f884fed4f5322a5dbb91f59b0d36d26fd55aef82ae3ec490cca3d57e1d2,True
-S1,256,stale_root,ok=false,ok=false,,37190,0xd491e9f4e528f476de2c6f05e471005c50e3ba1a589e88aa09f8ee0b97d3decc,True
-S1,1024,revoked_handle_neighbour_leaf,ok=false,ok=false,,39720,0xed954df0621e29787eb220c8569d6b6248adf7e1c675c7aee7d361f6f36c34a2,True
-S1,1024,revoked_handle_dummy_proof,ok=false,ok=false,,32599,0x0e87886de82374f0e853093b28b9a3ac4a5754392be69466737cc3db8748becf,True
-S1,1024,id_outside_claimed_gap,ok=false,ok=false,,39720,0xb4e9dd29f927768e0fd7cc50807bdc68356778fdf5d43e2c3fdba98f14d27ce6,True
-S1,1024,tampered_sibling,ok=false,ok=false,,39750,0xfb22407320c6199b37297675b43b104e41cddf2236d7fa77cdce0bb23b8212e1,True
-S1,1024,id_out_of_domain,ok=false,ok=false,,39540,0x13b5a87ce3cf2cdbc3c8e74ace358054a102fdebcf1fe191e20251d604e195ab,True
-S1,1024,wrong_root,ok=false,ok=false,,39750,0x61b7f5756e9f10848f330fe24950549849a1cf93f5a6c420f85d3f7db403ebc1,True
-S1,1024,stale_root,ok=false,ok=false,,39690,0xf128b2dd42ed3096026474503c602e28f2bb1f8645722ab3299c5574da5a20e5,True
-S1,4094,revoked_handle_neighbour_leaf,ok=false,ok=false,,41000,0x0d5b601e5526d56938f44265555b5cd324bdd9b251e7aa07666780cb55941f6e,True
-S1,4094,revoked_handle_dummy_proof,ok=false,ok=false,,33042,0x62967a85ff236a35db56e5da868535e87bce1b25653830d95b77bc0b4e9a9a74,True
-S1,4094,id_outside_claimed_gap,ok=false,ok=false,,40970,0x7903f432f0f1ed6aeccd51db2123871b4dcc11313def59766a1b852ef88c25c7,True
-S1,4094,tampered_sibling,ok=false,ok=false,,40970,0xe4083d182ef07ab71d41a5fa859e287b27f4d71b7c974dbae487703d2505ee91,True
-S1,4094,id_out_of_domain,ok=false,ok=false,,40730,0x872e3a40a59772dd5f211db7840758dc835876bce328d4ada404c3e2d8266ea7,True
-S1,4094,wrong_root,ok=false,ok=false,,40970,0x6a5783323cda88266a1369dfdb05b68672f11e9dbaae9f286012ed5787c8a0a2,True
-S1,4094,stale_root,ok=false,ok=false,,41030,0x0a945b6bd0c47109a4089969b0fd7296db81cdd5f5c25c8ab8add68abfa384ca,True
+sut,L,N,case,expected,outcome,revert_reason,gas_used,tx_hash,pass
+S2,,1,revoked_handle_honest_opening,ok=false,ok=false,,179403,0xde7b1156a46f8c3b271e6ef02fbdef747c572652b56af0ab67d2bb134b4bbc82,True
+S2,,1,revoked_handle_claim_y1,ok=false,ok=false,,179404,0x050da5c687be74fc313c2f8f7961bd84443edf667c3aa974fabe52eba2b6e73b,True
+S2,,1,tampered_witness,ok=false,ok=false,,179788,0x8c367746701e55be2eb37e2cd29d01724f9927cfa65d7c072abaf2a8ba931f81,True
+S2,,1,wrong_y,ok=false,ok=false,,179776,0x47ac0052e7db0d7ba73cc240efcc25aa0b0676cf39a537264e8866682557431c,True
+S2,,1,non_canonical_z,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S2,,1,non_canonical_y,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S2,,1,witness_not_on_curve,revert PrecompileFailed,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S2,,1,wrong_commitment,ok=false,ok=false,,179776,0x57769b83d523887b385c3939d34b18bdfaff0c067ed41e8b8df3dde1396b33a2,True
+S2,,1,stale_commitment,ok=false,ok=false,,179776,0xb5309d1811e3a4b32a42fa5c3093b772a3ce8658b21176605f22d952c1ada46e,True
+S2,,16,revoked_handle_honest_opening,ok=false,ok=false,,179415,0xb123e95ccaebf34bfefd21f33bb81d2ace4665c9701c3c753dc2252d426a8b2d,True
+S2,,16,revoked_handle_claim_y1,ok=false,ok=false,,179416,0x47e7bead6b36ac225cad3e97e8e07b85595c5f97d06aa4a82ef86c33f5bcb40e,True
+S2,,16,tampered_witness,ok=false,ok=false,,179776,0x6964db640faad1d8f40524ee2cd19da261cd02998538553b1f426e30c880a82b,True
+S2,,16,wrong_y,ok=false,ok=false,,179776,0xaf310762d0cbc3b88252d432f59cef4ecb04d0dadb866f337f690ebd492993db,True
+S2,,16,non_canonical_z,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S2,,16,non_canonical_y,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S2,,16,witness_not_on_curve,revert PrecompileFailed,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S2,,16,wrong_commitment,ok=false,ok=false,,179776,0xc6e014e04b4433b20b86924b2afefc61359b598eccf32e3526a82d7be4fdf532,True
+S2,,16,stale_commitment,ok=false,ok=false,,179788,0xc5f394488627b9de34fa198c17805bd08ccca50c56eb683d32f258d5257a8004,True
+S2,,256,revoked_handle_honest_opening,ok=false,ok=false,,179403,0xde008699d0d92ad54c77b90f3b688f5350d4f8ecd5f949484b9343f631cb45e6,True
+S2,,256,revoked_handle_claim_y1,ok=false,ok=false,,179404,0x272d54fad13fbc7874057d492bbbd5a426e4f8d6d3e5aed9a87141a5c8366be3,True
+S2,,256,tampered_witness,ok=false,ok=false,,179788,0xc071c09621e5b4e62cc81a72dc776962cef1dff262958a23772da2d6274cc064,True
+S2,,256,wrong_y,ok=false,ok=false,,179764,0xee9788d269de35c9581bc3d14305d84517596cfc0c4ff6339f016839e294fc85,True
+S2,,256,non_canonical_z,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S2,,256,non_canonical_y,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S2,,256,witness_not_on_curve,revert PrecompileFailed,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S2,,256,wrong_commitment,ok=false,ok=false,,179764,0x3cb1b232bde44bf155a8483520f493ad9b02fe65f62d3267f808591fa71465c6,True
+S2,,256,stale_commitment,ok=false,ok=false,,179788,0x7e4a247709af334051bc47d57383c640c6ff0e450b7d01e19edc0691c173ea73,True
+S2,,1024,revoked_handle_honest_opening,ok=false,ok=false,,179415,0x235deda91e01f7039ebdd97322497c97507862e875162ecee0f898116f073f2e,True
+S2,,1024,revoked_handle_claim_y1,ok=false,ok=false,,179416,0x036c1b6f41121c79de40d43a85aa10cd261fae5f0e4ccf591b77b7af42a09046,True
+S2,,1024,tampered_witness,ok=false,ok=false,,179788,0x81685eebac5df1c75840e4465e95552b181b1d825861df3b1bb94d0237d52317,True
+S2,,1024,wrong_y,ok=false,ok=false,,179788,0x57d29bd124811b66f535ce6215abe5cfed8c7895e844d48df130447eb65bfffc,True
+S2,,1024,non_canonical_z,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S2,,1024,non_canonical_y,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S2,,1024,witness_not_on_curve,revert PrecompileFailed,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S2,,1024,wrong_commitment,ok=false,ok=false,,179788,0xd161b18048826b2e0f79465599f4063deffb733823aa7343787940fc66771e62,True
+S2,,1024,stale_commitment,ok=false,ok=false,,179776,0x48cbfecb9a4c0444ebc47855572e3b847191783a3dea640c398201a5987857bb,True
+S2,,4094,revoked_handle_honest_opening,ok=false,ok=false,,179415,0xf8199ea09e8f31c9b4c5670de9b7d73d7f7eeeadef4c2dc2af5b5100fcf76568,True
+S2,,4094,revoked_handle_claim_y1,ok=false,ok=false,,179416,0x04c28f51301687756d608293f639995d178e68372d1115355b49d59f68560521,True
+S2,,4094,tampered_witness,ok=false,ok=false,,179764,0xe2b0ee28794e05fdd14ffd4cbd4c8230a36ca56621465d9c4b0f8dac7a54e224,True
+S2,,4094,wrong_y,ok=false,ok=false,,179764,0x66295054f38e562aa1bdeb7d0c7ab725450759f93eddbd09fd19dfa26cba4983,True
+S2,,4094,non_canonical_z,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S2,,4094,non_canonical_y,revert NonCanonicalScalar,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S2,,4094,witness_not_on_curve,revert PrecompileFailed,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S2,,4094,wrong_commitment,ok=false,ok=false,,179764,0x636dc7591eb64f602fcd7626445de3fba0b0195df39503307deed268da8ca47e,True
+S2,,4094,stale_commitment,ok=false,ok=false,,179788,0x293e8811b25acbaf251080b0c6720dab7ee8df9474d45fc2b4621dacd165c7f0,True
+S1,,1,revoked_handle_neighbour_leaf,ok=false,ok=false,,26020,0x6ce9e237587cd3319d9df527ba82b0a11cbc8915c45f20eb80f94be9212969e7,True
+S1,,1,revoked_handle_dummy_proof,ok=false,ok=false,,28169,0xcd31920370c80f09f0914baa6d6bc5b2e7ceac32732e36c50b81cb999ec5af61,True
+S1,,1,id_outside_claimed_gap,ok=false,ok=false,,26770,0x778705b0d8ae3e272ba65a1eb10ccaedfb8938b1ed76fcc0f49a6897a04a49c7,True
+S1,,1,tampered_sibling,ok=false,ok=false,,28927,0xc95dd083b1f2860e2322a7b71510e19a00473fac69d75071accde5c0f19d0ed4,True
+S1,,1,id_out_of_domain,ok=false,ok=false,,26740,0xf5652fe84904708667043ef3079637b5e2e6cab1cdee146cc8bb686224ec927c,True
+S1,,1,wrong_root,ok=false,ok=false,,28927,0xe57aabcdb4ddb3080cede7cbca9e5a4ae3e56ec3c63af274ca3d0fa51a3253e4,True
+S1,,1,stale_root,ok=false,ok=false,,28927,0x82332bbc6d8bd9288baea38871d364a3b78cfc6a7dc0736e3367fa02f01239ef,True
+S1,,16,revoked_handle_neighbour_leaf,ok=false,ok=false,,31140,0x03fc1ce217dff43d7faa6ee41dd5705b2d16a6e0bdd50aaadd34ff1041a00b82,True
+S1,,16,revoked_handle_dummy_proof,ok=false,ok=false,,28169,0xd0d0651fb4019c22b4a8311f10d4230a2a5e2f797fef5794d5f36d42a3c0c4fe,True
+S1,,16,id_outside_claimed_gap,ok=false,ok=false,,26740,0x382e7db8194def66d192cc18b1a46114952926cfcc9e015fcf9a5ceac54d7211,True
+S1,,16,tampered_sibling,ok=false,ok=false,,28925,0xe4e9bafe595e709ecc31ea5026cff0d01844ca999546723d8ac358d2895d757d,True
+S1,,16,id_out_of_domain,ok=false,ok=false,,26740,0x47a3425d84d36850f9477d1a21fe9786f8cb263468433414aae0357acd53ae98,True
+S1,,16,wrong_root,ok=false,ok=false,,28925,0x55dda9a5417f5e29e6672e016a302be85f1b5002798efb447a3f927258b70b72,True
+S1,,16,stale_root,ok=false,ok=false,,32261,0xfa05eff2ba039bc2dd33316b1fcc3f9c3893cf81f557a1b2cc79d56c47c818b8,True
+S1,,256,revoked_handle_neighbour_leaf,ok=false,ok=false,,37070,0x28f70bbf1f0d5cc494ba6410fa188eca4afd93bd9a7ffb882c9ce33572990c52,True
+S1,,256,revoked_handle_dummy_proof,ok=false,ok=false,,31701,0x41cccf024e76086ec9f903958379048f0554be42fc6926e527f174841bffe1be,True
+S1,,256,id_outside_claimed_gap,ok=false,ok=false,,37190,0x8bdf3643f612f3c2917575021621835afc9b2087daab1b7e9c9509fa8f40327b,True
+S1,,256,tampered_sibling,ok=false,ok=false,,37190,0x724c8a8c9fab7289c642c87cec999301e8c771df0f441dad18a9b466eea7ea26,True
+S1,,256,id_out_of_domain,ok=false,ok=false,,36950,0xbf82ff4a31a7a791dfeb57d1fb973c517ca54361c62d6f07cd45c11f81f951da,True
+S1,,256,wrong_root,ok=false,ok=false,,37190,0x5abf7f884fed4f5322a5dbb91f59b0d36d26fd55aef82ae3ec490cca3d57e1d2,True
+S1,,256,stale_root,ok=false,ok=false,,37190,0xd491e9f4e528f476de2c6f05e471005c50e3ba1a589e88aa09f8ee0b97d3decc,True
+S1,,1024,revoked_handle_neighbour_leaf,ok=false,ok=false,,39720,0xed954df0621e29787eb220c8569d6b6248adf7e1c675c7aee7d361f6f36c34a2,True
+S1,,1024,revoked_handle_dummy_proof,ok=false,ok=false,,32599,0x0e87886de82374f0e853093b28b9a3ac4a5754392be69466737cc3db8748becf,True
+S1,,1024,id_outside_claimed_gap,ok=false,ok=false,,39720,0xb4e9dd29f927768e0fd7cc50807bdc68356778fdf5d43e2c3fdba98f14d27ce6,True
+S1,,1024,tampered_sibling,ok=false,ok=false,,39750,0xfb22407320c6199b37297675b43b104e41cddf2236d7fa77cdce0bb23b8212e1,True
+S1,,1024,id_out_of_domain,ok=false,ok=false,,39540,0x13b5a87ce3cf2cdbc3c8e74ace358054a102fdebcf1fe191e20251d604e195ab,True
+S1,,1024,wrong_root,ok=false,ok=false,,39750,0x61b7f5756e9f10848f330fe24950549849a1cf93f5a6c420f85d3f7db403ebc1,True
+S1,,1024,stale_root,ok=false,ok=false,,39690,0xf128b2dd42ed3096026474503c602e28f2bb1f8645722ab3299c5574da5a20e5,True
+S1,,4094,revoked_handle_neighbour_leaf,ok=false,ok=false,,41000,0x0d5b601e5526d56938f44265555b5cd324bdd9b251e7aa07666780cb55941f6e,True
+S1,,4094,revoked_handle_dummy_proof,ok=false,ok=false,,33042,0x62967a85ff236a35db56e5da868535e87bce1b25653830d95b77bc0b4e9a9a74,True
+S1,,4094,id_outside_claimed_gap,ok=false,ok=false,,40970,0x7903f432f0f1ed6aeccd51db2123871b4dcc11313def59766a1b852ef88c25c7,True
+S1,,4094,tampered_sibling,ok=false,ok=false,,40970,0xe4083d182ef07ab71d41a5fa859e287b27f4d71b7c974dbae487703d2505ee91,True
+S1,,4094,id_out_of_domain,ok=false,ok=false,,40730,0x872e3a40a59772dd5f211db7840758dc835876bce328d4ada404c3e2d8266ea7,True
+S1,,4094,wrong_root,ok=false,ok=false,,40970,0x6a5783323cda88266a1369dfdb05b68672f11e9dbaae9f286012ed5787c8a0a2,True
+S1,,4094,stale_root,ok=false,ok=false,,41030,0x0a945b6bd0c47109a4089969b0fd7296db81cdd5f5c25c8ab8add68abfa384ca,True
+S4,,1,tampered_A,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S4,,1,tampered_B,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S4,,1,tampered_D,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S4,,1,tampered_c,reject,ok=false,,146398,0x42be7dcc2dd8fd37f19d2fabf48a9be768deafefad62addf0b446f1b62145308,True
+S4,,1,tampered_z_r,reject,ok=false,,146398,0x8b681ab69001b1a5ec7ff0c866b65c8574b072c38ad8b11eea470e7d70b403e7,True
+S4,,1,tampered_z_t,reject,ok=false,,146398,0x88874015d53d95f5e01d5378a87e450b49a2eccf709389ce9b7483f0ea60c7ba,True
+S4,,1,identity_A,reject,ok=false,,144701,0xc5790803d3c740222f521abdf4d7d97de4fdab023ed785f49071c548fabccd48,True
+S4,,1,noncanonical_z_rho,reject,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S4,,1,wrong_ctx,reject,ok=false,,146386,0xcd92bb8dafd80a0a40d651b4e705c116d1590c2e93b50924a162534971938a75,True
+S4,,1,wrong_registry,reject,ok=false,,146398,0x39b5e8dce21a5bb17ea650976ef88089a771f77375fe912c93a90b5b509ec312,True
+S4,,1,revoked_handle_fake_y,reject,ok=false,,249812,0x226ff5c737af810ab1bbcbe88e86fc7e7ba114f24821bb5583b78a7d237b72ab,True
+S4,,1,stale_commitment,reject,ok=false,,146386,0xb82f321e1073290af5fef7e37e70ffa458602253b7da8a3b9758e8d6a548619a,True
+S4,,16,tampered_A,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S4,,16,tampered_B,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S4,,16,tampered_D,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S4,,16,tampered_c,reject,ok=false,,146386,0x99d0923184e4fe28d0dabba2b58c164b87085a88c629c7f8aa4b6d81059eb87c,True
+S4,,16,tampered_z_r,reject,ok=false,,146386,0x70d0d2e024daa89f3480dca5e72572ae63e5ea36ce071b45f99d1949a915954a,True
+S4,,16,tampered_z_t,reject,ok=false,,146386,0xb3f944fbab573032614d9bfd1b7559090e9e31344f3b66b8701e15256b4b5b73,True
+S4,,16,identity_A,reject,ok=false,,144689,0x2faf37a90d30f9e42133e1b22ac352066a611fd4ad5f67f8f9a506b65458d30d,True
+S4,,16,noncanonical_z_rho,reject,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S4,,16,wrong_ctx,reject,ok=false,,146386,0x327cec8fea9425d4b1728c9cb27277c4d5c0c825b5086a80b447aa6bba977759,True
+S4,,16,wrong_registry,reject,ok=false,,146374,0x5afefde6ac2cd6a2cb5795d6f7485e04dafe348f04efee5dba0bb26a87fd9ec8,True
+S4,,16,revoked_handle_fake_y,reject,ok=false,,249764,0x8ba6cd745d7fc8b522fb0285550b09b0b86830a85946922f1edef7e311d247ef,True
+S4,,16,stale_commitment,reject,ok=false,,146398,0x9ef66fb33b15e29169c25b78316a61bfe0cd112b4e77dd4b6363c5cd76db7cbe,True
+S4,,256,tampered_A,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S4,,256,tampered_B,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S4,,256,tampered_D,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S4,,256,tampered_c,reject,ok=false,,146350,0x697e0a0f65de141fcf19df37d9758c7baa40743649ba814c3ad74e8029a95f04,True
+S4,,256,tampered_z_r,reject,ok=false,,146350,0xe4bb39f521430eb65ba161cd285231a3924f0b2ce7f15b8d7f031d05edccaa13,True
+S4,,256,tampered_z_t,reject,ok=false,,146350,0x6645c28550e8ac8de71261bf086e9f02d32118926c049376c745fa6c33a0150e,True
+S4,,256,identity_A,reject,ok=false,,144665,0xe7728bee37e0b110e9bf90521773684f75fe4ad9b0c8d4fe457082ecf7ac5a41,True
+S4,,256,noncanonical_z_rho,reject,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S4,,256,wrong_ctx,reject,ok=false,,146362,0xbea8b239ce59ac987b3d3bf4c789451f28dd2eeaa7b0b185f823ea9d733681a0,True
+S4,,256,wrong_registry,reject,ok=false,,146398,0xa5c36da9004e48437c8d83232025c166cd4799750fa54d08f6ad007f1f4973b1,True
+S4,,256,revoked_handle_fake_y,reject,ok=false,,249800,0xf46a0cc781469a882f498b5a4b7dfaa7d8981567f366e7a60ddd083ae933ed75,True
+S4,,256,stale_commitment,reject,ok=false,,146422,0xd488ba7f38faebdd9139dd837d82dd1db25e7fbdfd44b019847c9472ac363232,True
+S4,,1024,tampered_A,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S4,,1024,tampered_B,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S4,,1024,tampered_D,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S4,,1024,tampered_c,reject,ok=false,,146410,0x6b60c0ffe70eeb70979aa5979cd6456aa34ec4da193f30673db2afa48fe90c99,True
+S4,,1024,tampered_z_r,reject,ok=false,,146410,0xee68f42038fb7c31e166cf340343ffe77b8950ac5b1f0b418021cae104aadaea,True
+S4,,1024,tampered_z_t,reject,ok=false,,146410,0xe3b829c4ea4418f6d83dd867bb70ec48fba5ff4551a5c17b1c7f2af7c270c466,True
+S4,,1024,identity_A,reject,ok=false,,144713,0x1d23e240a222939340f3d97b68f725ce817486126ad7ada33bdeca5676da40b3,True
+S4,,1024,noncanonical_z_rho,reject,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S4,,1024,wrong_ctx,reject,ok=false,,146410,0xfdf5688d6fc22c82ace9baab1c020583e51e3978cd0298d0b8e107b67147b84e,True
+S4,,1024,wrong_registry,reject,ok=false,,146386,0x6ddddd17a7bbe1c1fbf517a2871261e765aada6370fcdd272e159ebc08ff1c90,True
+S4,,1024,revoked_handle_fake_y,reject,ok=false,,249836,0x876360e529eaa4b79edebcd3559d8d522f677237c7587a472c1878c318445a26,True
+S4,,1024,stale_commitment,reject,ok=false,,146398,0xc747695970c3c6bc22ca77abbe7a356b1c6c3b5f5971d69bb66f8bf3d943153f,True
+S4,,4094,tampered_A,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S4,,4094,tampered_B,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S4,,4094,tampered_D,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S4,,4094,tampered_c,reject,ok=false,,146410,0x4f212eb9eeb7baac7432bc6c7c8ffce0062d8cec7c1f7461916eaa64babc7d72,True
+S4,,4094,tampered_z_r,reject,ok=false,,146410,0x2a75e26bc171a2caab37280868a0f5e12721daf6f7cb55ec79f6d2b3cd32712c,True
+S4,,4094,tampered_z_t,reject,ok=false,,146410,0xc32324e660f1184bf2393d9b0a2976690fddd3838d0512d582f296a5199813d5,True
+S4,,4094,identity_A,reject,ok=false,,144713,0x0fa72f5f75fca9d93f90adc894645e78502326aea43de594609db913e010570f,True
+S4,,4094,noncanonical_z_rho,reject,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S4,,4094,wrong_ctx,reject,ok=false,,146422,0x8e3f6fce9cd53787a954068df6c41a8d8475942d59eb9954c486cfec7243fc5a,True
+S4,,4094,wrong_registry,reject,ok=false,,146386,0xd1efea51e76ee72f4509d5bab282cc2ee9f96f051148d46915d09045710a9cb2,True
+S4,,4094,revoked_handle_fake_y,reject,ok=false,,249800,0xe5b5348d6a8c2fcc78e5261c3da048b96ea30dfa1f7a5d1ff19f6153771ad56b,True
+S4,,4094,stale_commitment,reject,ok=false,,146410,0xb5de0b190ef920be978d9b6721d67db351d4bbbd793cdc00eac2d69a95b5b256,True
+S5,2,1,tampered_last_message,reject,ok=false,,226525,0x5347ae9ac34f2961db258ed2e53b519c99f32df71dd265334643920a1d08dd6f,True
+S5,2,1,tampered_Abar,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S5,2,1,handle_swap,reject,ok=false,,226525,0xbf1cfd95d00bad48660daff6bd94e0537ca8d29e1b0e40907edab71c06685e6e,True
+S5,2,1,two_challenges,reject,ok=false,,226489,0x8dde8bf62d5b00d125757fb5b18e5673c3659ee10358170534d7701fcad9d8ab,True
+S5,2,1,wrong_issuer,reject,ok=false,,398286,0xb2e398c772483605995a9f2c475ad1d4be29bd9672da43094541464daef78508,True
+S5,2,1,stale_commitment,reject,ok=false,,226489,0x3ad67def2dddbd9e394b85af6a50bd18c140d3e89a9aab031c11b47c7f5e3cb0,True
+S5,2,16,tampered_last_message,reject,ok=false,,226501,0x3b713e9ca222b8709f92242faf9870da4894f868b674fe375eed1375f9bc46d3,True
+S5,2,16,tampered_Abar,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S5,2,16,handle_swap,reject,ok=false,,226513,0x4e828854b650c0efdbc66134a134ba7d892a65af1b2e85cbd395bd14df387700,True
+S5,2,16,two_challenges,reject,ok=false,,226501,0x99c800411c924d87599f54cb00be8571b133163ca7219513f77755b6052887db,True
+S5,2,16,wrong_issuer,reject,ok=false,,398286,0xcf478e835293180b01df1d249776c19c82c2ebf3011b6bcb1686861cd18d93ee,True
+S5,2,16,stale_commitment,reject,ok=false,,226525,0x35bf31727035a511f947472e679c27dec24fbd5069c106ffb75db6b8f66af69a,True
+S5,2,256,tampered_last_message,reject,ok=false,,226501,0x3cdddfd9109cb873f23fd2fe7ca80d99c6a364ecb0c25f3e6cd9cc8f5e2e6fd5,True
+S5,2,256,tampered_Abar,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S5,2,256,handle_swap,reject,ok=false,,226501,0x203a9ab106fed7100a5f912e203c4477e16fe91f5a0c7e3ca9e8be0ced23e108,True
+S5,2,256,two_challenges,reject,ok=false,,226501,0x8616da0de2f416c6f88b24cdeb2111175c22451cd765ca25dd3caaf8c07aed2b,True
+S5,2,256,wrong_issuer,reject,ok=false,,398274,0x85b0de5a441e9a29fb9bb9bf2bff814839954a5bde0c8584764de5d133639150,True
+S5,2,256,stale_commitment,reject,ok=false,,226501,0x2b0bf6b291ba6233a5c5a2d81b4ff108bc4377b4ebf146a935f7eb403896bae8,True
+S5,2,1024,tampered_last_message,reject,ok=false,,226501,0x420f0ebc325190eef0e2c126e1a557cc91c71ab54677ca42fce7678562d263cb,True
+S5,2,1024,tampered_Abar,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S5,2,1024,handle_swap,reject,ok=false,,226501,0x04ff817a234e0414ca212cd35073054a489bec0e3c68bb9bf98eb707499b673a,True
+S5,2,1024,two_challenges,reject,ok=false,,226501,0x6565fa6d0748a590dd124c632aa768ccf51186f027c4d188b63acb3ab4ec5e1e,True
+S5,2,1024,wrong_issuer,reject,ok=false,,398262,0x70a2d22f91c35bd2cb22600344b32d5625374e656bcdb955beb0becd29b5b664,True
+S5,2,1024,stale_commitment,reject,ok=false,,226537,0xa9e9a415c4d1ea1a485d3cf02c3a622da7e04fa10ea52c3bac79e5a47731207a,True
+S5,2,4094,tampered_last_message,reject,ok=false,,226525,0x7f991c1448ccb39349b0551dd6370612ddfca7a3e608c83b18b511f921616e87,True
+S5,2,4094,tampered_Abar,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S5,2,4094,handle_swap,reject,ok=false,,226513,0x594475933ff01728bdf052b5cde4887fac72dafb4aefd5fcb0365377428d579d,True
+S5,2,4094,two_challenges,reject,ok=false,,226501,0x3e61e0847281841bf828a0ce4ea20883b971bf05858c7bf42bd421b95e766035,True
+S5,2,4094,wrong_issuer,reject,ok=false,,398310,0x7e2d9d6aecc890af76af833a6955ec3b17e3f9e8f285139d3dc3d35cde14b218,True
+S5,2,4094,stale_commitment,reject,ok=false,,226513,0x42c4e546037c6c47516f947729b24906b8b9c11785399b4c450222dcce4459b9,True
+S5,5,1,tampered_last_message,reject,ok=false,,253915,0xe6de8a0ab2b2633c64d8fdb305b10235098786f5fd9664afb99348a2f906d681,True
+S5,5,1,tampered_Abar,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S5,5,1,handle_swap,reject,ok=false,,253927,0xb9686b0a2152139ad211cfb27578e7e656db050b845df7be2a384d8e62d54f28,True
+S5,5,1,two_challenges,reject,ok=false,,253951,0xad102871801d6a8528e94c9f7339c3b916805fa2a78faa44e12e151ce5c2a13b,True
+S5,5,1,wrong_issuer,reject,ok=false,,425688,0x90a9fd3e00e18ea6a07ed1fa52cef218ffb87ae6d74daf834c4a0fcc6afa50da,True
+S5,5,1,stale_commitment,reject,ok=false,,253951,0x48253ae8f3106165c3f5de206844bf90e24d9954e75cb814b61f6a72fdfed402,True
+S5,5,16,tampered_last_message,reject,ok=false,,253951,0x8e04c4644b6b871905e0e365dce70f42e738883f2adb1667894fcc5613b140c0,True
+S5,5,16,tampered_Abar,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S5,5,16,handle_swap,reject,ok=false,,253963,0xf269ccd894b13ca4cb9b48db9d173b213a5ed3674b1e2ce9aab4999f46ef952b,True
+S5,5,16,two_challenges,reject,ok=false,,253939,0xdf4fd36e98dd36df86a6068a46db5b4a206e06ce849dacf41f711eca8060ae5a,True
+S5,5,16,wrong_issuer,reject,ok=false,,425700,0x042adc663bd8d04ca055a14054c4e43f0d0f7d29e40c59319d70e683a6c7ef7a,True
+S5,5,16,stale_commitment,reject,ok=false,,253915,0xd28eb6a6cc193c40ff5ae44e0fa356e2b57ed0c50cee3ac5df29ef21eaaadc28,True
+S5,5,256,tampered_last_message,reject,ok=false,,253951,0x81130930fd8f744d0e51a6ecb278cc51b4147253af83a9f1848b58d6997b7ff5,True
+S5,5,256,tampered_Abar,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S5,5,256,handle_swap,reject,ok=false,,253963,0xeb937483fa528fca1031d71bfd5a1c1233498370e4a066b9dc627ba81fc1fa9c,True
+S5,5,256,two_challenges,reject,ok=false,,253891,0x1d13b90a5c0ef559f3a7d5aec784a24933415b1bc9585818ae72ae92ed166213,True
+S5,5,256,wrong_issuer,reject,ok=false,,425700,0xcefd7468edfb93b84ec6f6db6462949899ceb0893b3f27f12c22d8c04f0ceb5b,True
+S5,5,256,stale_commitment,reject,ok=false,,253879,0xb4c4aa6e2317ce3b84dd7f8b6c36ddc09dd238e721f6aef6d2084cec59fd1fc1,True
+S5,5,1024,tampered_last_message,reject,ok=false,,253927,0x21c303ca27a9ac6cfe8c65d44785029a3cbacf913f21b25e9c409377700005fc,True
+S5,5,1024,tampered_Abar,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S5,5,1024,handle_swap,reject,ok=false,,253927,0x0a4e676c308c3c6658420ce210acc337e71449a484ad65467ccbb95cba6d03cf,True
+S5,5,1024,two_challenges,reject,ok=false,,253975,0xcf9b256ea58fb9524de4fc32942921891241030068aea1e0c1a0ed9c7457d849,True
+S5,5,1024,wrong_issuer,reject,ok=false,,425736,0xaae7f794a92cecd724b783c4fd11e5c031f43374851dfc4130498f8f739c5a40,True
+S5,5,1024,stale_commitment,reject,ok=false,,253939,0xa79a9a2a1a9d2d0bf7bda3c07ec884337f9d431ac193f8586af9d608d26537ab,True
+S5,5,4094,tampered_last_message,reject,ok=false,,253951,0xcc79fda57030e6ee05433e7054b19aa6c031d1f99bcd3120a328e51b1ec79e1b,True
+S5,5,4094,tampered_Abar,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S5,5,4094,handle_swap,reject,ok=false,,253927,0x6fe39612b5eb463fc2f303591dcdfc2b684b8a113a07fbb0518ef2c2c6521005,True
+S5,5,4094,two_challenges,reject,ok=false,,253975,0x1cba3cfd530b31cec7d67563c1e7ca7374a9214fae4c03b8f1db0489d02bcdd2,True
+S5,5,4094,wrong_issuer,reject,ok=false,,425676,0x4a3c4484846ffc4a7cc49f49c465f85c6dfef43e6d71891d6eb3aa1f0176c0f4,True
+S5,5,4094,stale_commitment,reject,ok=false,,253963,0xebdc6cd0c3f7d6398aecceb9d0eaf9d64c72a82c2577a21ae298877f5e78a469,True
+S5,10,1,tampered_last_message,reject,ok=false,,298573,0x97dc12eb57d1fd007137e968e2047f926c95b7929c7f633f529d337e4a85213c,True
+S5,10,1,tampered_Abar,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S5,10,1,handle_swap,reject,ok=false,,298597,0xd70be6a670d1e9149f333119abac465ae0273d026adb0d88967b949e7635b28f,True
+S5,10,1,two_challenges,reject,ok=false,,298573,0x403bd62b80de1792e1c08ca71eb570cdbf69c29aa952456b1d1f638d2edfa0ed,True
+S5,10,1,wrong_issuer,reject,ok=false,,470346,0x06b2e30178c29b828e7d47eb93a32d49c0047a22df9fca903a84e0121b3cf539,True
+S5,10,1,stale_commitment,reject,ok=false,,298597,0xa5c8ed3114ba323af993bfb7b33f546cbc8f4c30566c59b0842d93a0b22217a8,True
+S5,10,16,tampered_last_message,reject,ok=false,,298633,0xf148dc199cf94960289ed90b604ff1bd3fd6b3ab6821425c4efe2771d0af8ea1,True
+S5,10,16,tampered_Abar,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S5,10,16,handle_swap,reject,ok=false,,298621,0x2fd7f6d0182dbbf16be00e83454b4f166b681044969ab158431411aa14ace1db,True
+S5,10,16,two_challenges,reject,ok=false,,298645,0x98e0a9e49a1bbb0bebf2bbaf040c94ff1f63d502b4c246747e8ac68c459dd6b6,True
+S5,10,16,wrong_issuer,reject,ok=false,,470382,0x1ef0f45fe82b88ab63bc99be3cb1afa8a23a1a460497c84fba48a835d45df02b,True
+S5,10,16,stale_commitment,reject,ok=false,,298585,0xf2d38741aeaf75a32da63bfc67164a843b505992f120eb41bc9b039c18d238df,True
+S5,10,256,tampered_last_message,reject,ok=false,,298645,0x2199390549a0efc73979041cd2557849f55e8fd4d88992c19e676cfee0514035,True
+S5,10,256,tampered_Abar,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S5,10,256,handle_swap,reject,ok=false,,298585,0x7ec95b30ee75267f8e1e01b10a9a5ed999fd35740c0e9ab0eb0bc062d2c0d46b,True
+S5,10,256,two_challenges,reject,ok=false,,298597,0xa84798ab69052b52453e0c5b58d3574c9f5dc84b2394a5b61f20ca1042c9e652,True
+S5,10,256,wrong_issuer,reject,ok=false,,470406,0x9ea29155b5f8e2f301d4f72f3e9e357f2f7211080e10c30ea8592ae71ce1b9cb,True
+S5,10,256,stale_commitment,reject,ok=false,,298585,0x5cd654d0c9c0a37b607035a0048f794457cb408fe12c070e0915fdbb2b314c1f,True
+S5,10,1024,tampered_last_message,reject,ok=false,,298609,0x43c574d0325eb41fcd58fbeb583bcc22a34b3cde4df45267f13fc95130d4daae,True
+S5,10,1024,tampered_Abar,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S5,10,1024,handle_swap,reject,ok=false,,298597,0xa22542aad6ed432220e86ac762ef26f45ccf18ab0970c45724faac2ad3270f9b,True
+S5,10,1024,two_challenges,reject,ok=false,,298621,0xfc65c3ed1bf8f74695fbb52bfa3e5b5d092c0b1ff3b6b7d62536e31ffdb062c0,True
+S5,10,1024,wrong_issuer,reject,ok=false,,470370,0x4f7c9320040446f29437ca89990829fa10bed463563dc9a96d783d106d50e951,True
+S5,10,1024,stale_commitment,reject,ok=false,,298609,0xb2c7344eef227f5de7a07c137d34d7193326c323c58d9b5a78eac31c55fcfae3,True
+S5,10,4094,tampered_last_message,reject,ok=false,,298597,0x24fdf9756c8631675b08338115329b7eb064a59efcb9a003c6fc3ab130bb2572,True
+S5,10,4094,tampered_Abar,reject,revert,VM Exception while processing transaction: reverted with custom error 'PrecompileFailed()',,,True
+S5,10,4094,handle_swap,reject,ok=false,,298621,0xe6ba2d634279fdc6d7c51b61e675d0cbe6a8ef7128d23b1564f7f5336d6dfb62,True
+S5,10,4094,two_challenges,reject,ok=false,,298621,0x08daa67a5f61e886cfea11a027c0471d5b227b1328040a77b28fb8a6045d561d,True
+S5,10,4094,wrong_issuer,reject,ok=false,,470346,0xfe82ceefb595c6df6e827548768160d23894a6ddbc013dcaed41d0f6e2e5de25,True
+S5,10,4094,stale_commitment,reject,ok=false,,298585,0x4e8c6e4fca4c77b55c8b9fc8e94f07341e817bd37ba8e6b7cbdeb6d745e8fd53,True
+S4-plain,,1,tampered_A,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S4-plain,,1,tampered_B,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S4-plain,,1,tampered_D,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S4-plain,,1,tampered_c,reject,ok=false,,165660,0xe617f1cf8db84b3aa697280e204958ea40569391817cd615dc65f337a21c9944,True
+S4-plain,,1,tampered_z_r,reject,ok=false,,165660,0xca08f4d68e0e251226c9796f33e040c588b8b53b6f3526d8b417e30e117a3ddf,True
+S4-plain,,1,tampered_z_t,reject,ok=false,,165660,0xe9be839002e02c363ac202418632ae088679f9a42416f3ea4af54d5d9b96dadf,True
+S4-plain,,1,identity_A,reject,ok=false,,49913,0x54fa1fbc66b8525cd331a8e1bda7e8632492555f60429d208d0d7e0fbde9457b,True
+S4-plain,,1,noncanonical_z_rho,reject,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S4-plain,,1,wrong_ctx,reject,ok=false,,165660,0x60c03cafddaac97deaf5f76354fbb7de7dd6088b0b2f5bd31b8b890016cb9da0,True
+S4-plain,,1,wrong_registry,reject,ok=false,,165624,0xc7037d02df88ea614ee8c8a5d05d68e29538fae96ee194b747960f29a07fe607,True
+S4-plain,,1,revoked_handle_fake_y,reject,ok=false,,272946,0x7a7f1eff9fdfd737d8b938b6810edeaeeac106c8a05360c8aba3f63f4d7058fb,True
+S4-plain,,1,stale_commitment,reject,ok=false,,165672,0x15652f8515209ead5416325c880993aa992cc59c637a407965aee679818521ff,True
+S4-plain,,16,tampered_A,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S4-plain,,16,tampered_B,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S4-plain,,16,tampered_D,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S4-plain,,16,tampered_c,reject,ok=false,,165672,0x8b165ccc52f1f57d0c87b09c6d898711c10c1ee977c78a01689dfb80e0ace682,True
+S4-plain,,16,tampered_z_r,reject,ok=false,,165660,0xa5e24ef8b7a705ca48e10e6d27469193f59c2f73c502957fcb3c5a6c01436a7c,True
+S4-plain,,16,tampered_z_t,reject,ok=false,,165672,0x8140749170b815355e50c115a65d9a63440070579dd5a202ecaad68f2e3c1d3e,True
+S4-plain,,16,identity_A,reject,ok=false,,49925,0x195e879b45ab61cc51116b6746ba3fc483ba2c631bcf2b2f064c9d8494f7eded,True
+S4-plain,,16,noncanonical_z_rho,reject,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S4-plain,,16,wrong_ctx,reject,ok=false,,165672,0x2c2a8d6431576fca13199c4345f1ed90f7a668d3695cee6ccdb0a8f019c8d167,True
+S4-plain,,16,wrong_registry,reject,ok=false,,165636,0x940f75c198ea7aeb4eca3c258805549381ff1fd5b5cf69f243b11e6d4d3afa16,True
+S4-plain,,16,revoked_handle_fake_y,reject,ok=false,,272982,0xf7a9884f7011fe3f85749421ecd0d8fd43ff79d5f3ef6d290e6dc1c8a08797c7,True
+S4-plain,,16,stale_commitment,reject,ok=false,,165636,0x4084feff48ff7616d42ede880931975e84abf727c282f7685c6c2a31b37ed5be,True
+S4-plain,,256,tampered_A,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S4-plain,,256,tampered_B,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S4-plain,,256,tampered_D,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S4-plain,,256,tampered_c,reject,ok=false,,165612,0x110bcb9f7eb46a56311b11930988da8570c052fba3e62a3eb145f8358fdc26e6,True
+S4-plain,,256,tampered_z_r,reject,ok=false,,165612,0xdad9fca91c92bf66c1be90636b533a9ce7829ef8989d4269f9b569c706db0e11,True
+S4-plain,,256,tampered_z_t,reject,ok=false,,165612,0x44452e7947b61d5a27b0a026b543a3e0096b11e459a8a2f168e351a0dee57583,True
+S4-plain,,256,identity_A,reject,ok=false,,49877,0x09015bdcda3847dab36199f4e10af4864420e813f3326e5958943ebd1edccf30,True
+S4-plain,,256,noncanonical_z_rho,reject,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S4-plain,,256,wrong_ctx,reject,ok=false,,165612,0x54feda915dfddbd68a9a1971d8b48eeb64312fb3c8d20675c21d4036d00b7259,True
+S4-plain,,256,wrong_registry,reject,ok=false,,165636,0xd10e9e696ff6dd1c3e232d3badeacc12af49355fcb8995fe435b9ec859775558,True
+S4-plain,,256,revoked_handle_fake_y,reject,ok=false,,272934,0x470f3223ef3a71317a818b0f77b7c2b783009f9dd70461975bfe2fa9058d6bfb,True
+S4-plain,,256,stale_commitment,reject,ok=false,,165612,0x86b5e5bc3f02d0dd5fcf75483e617ab82d7a8780f4a2ade5ec7bf8d9624de4fe,True
+S4-plain,,1024,tampered_A,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S4-plain,,1024,tampered_B,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S4-plain,,1024,tampered_D,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S4-plain,,1024,tampered_c,reject,ok=false,,165660,0x6f23d9860ece4496925e840e2627984bb2feee75fb3bce4186231115967f8dc8,True
+S4-plain,,1024,tampered_z_r,reject,ok=false,,165660,0x839c3bad6e1d56766b299bd021eae932636b8edaa68685a891ae3c14c3ba7089,True
+S4-plain,,1024,tampered_z_t,reject,ok=false,,165660,0x31023383a4374e3f1c79a2ae1083bcc8638e8ca297590542bc30840e50c2dde1,True
+S4-plain,,1024,identity_A,reject,ok=false,,49913,0xf219705491716635a09d62c42986c70b839da6f98038b2a0765138cfb87472fe,True
+S4-plain,,1024,noncanonical_z_rho,reject,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S4-plain,,1024,wrong_ctx,reject,ok=false,,165648,0xbab7ac6dd0e4849058e62a74ed48ced75a9660bf2534f79383ee3acb74c8bfd6,True
+S4-plain,,1024,wrong_registry,reject,ok=false,,165660,0xcf8da7317c0eb1f52192e1700618affdb97bc940ebe0bf157ecc1ad34c7ed78e,True
+S4-plain,,1024,revoked_handle_fake_y,reject,ok=false,,272970,0x2197fa0207e873402d1a1128f910effd000893c67675abb7d75e17a481f8dbb1,True
+S4-plain,,1024,stale_commitment,reject,ok=false,,165648,0xa5f0c016d0fefadbcc3e268e076cb9f0a7799c8805ed1ce7d49f32d2e9c653da,True
+S4-plain,,4094,tampered_A,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S4-plain,,4094,tampered_B,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S4-plain,,4094,tampered_D,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S4-plain,,4094,tampered_c,reject,ok=false,,165648,0x5e617b69401d2e8a5b428a2a6f486f352dae99b5a3d987dbfa3717877433f9bd,True
+S4-plain,,4094,tampered_z_r,reject,ok=false,,165648,0x473bcbe07e9ab2ca8529dc0635f4143d2651f5299e2ab75525435b3c6f0fc096,True
+S4-plain,,4094,tampered_z_t,reject,ok=false,,165648,0xc134ded0d22d3c3376068380f0b367072c1f720722938109ab450309751ac9f7,True
+S4-plain,,4094,identity_A,reject,ok=false,,49913,0x5b46524c9194fad98fbb03ae963f84567b878c7144c5501dd2a0dfcc7ccafd10,True
+S4-plain,,4094,noncanonical_z_rho,reject,revert,VM Exception while processing transaction: reverted with custom error 'NonCanonicalScalar()',,,True
+S4-plain,,4094,wrong_ctx,reject,ok=false,,165648,0xcfa1fd9f22f674b1122b6b675f8722dd5a4fdaf0fb1026b6ed6ce34703c5084a,True
+S4-plain,,4094,wrong_registry,reject,ok=false,,165672,0x07c26c460cda331373c6d6979cb78fb1771d0e823eb4ac3571ba047f89e90bdf,True
+S4-plain,,4094,revoked_handle_fake_y,reject,ok=false,,272946,0x057fef4436c3a8c8f27a6a5238e498717a5b0dc6b2a545593b5d13ad4f81e042,True
+S4-plain,,4094,stale_commitment,reject,ok=false,,165660,0xb42b371ac9e69b53a7ca64d161e17b0db5c3b41957c2dab9c3489b72f39a02dd,True
+S5-plain,2,1,tampered_last_message,reject,ok=false,,261505,0x2c5ffbe98e7023676890a59ead84f8f0ceb3cdc9a195abb0ff311c9170f881f5,True
+S5-plain,2,1,tampered_Abar,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S5-plain,2,1,handle_swap,reject,ok=false,,261493,0xca3b3c63f79a416ceeb97a693413510c4291b585597f4240c11d9e039c893594,True
+S5-plain,2,1,two_challenges,reject,ok=false,,261505,0xd944e9b22853138f9d6ec48ae39fb95761c56e46c3226fe88a79e0016d47ddff,True
+S5-plain,2,1,wrong_issuer,reject,ok=false,,443389,0x677ca1f58acc4559bd9f876c2541fd1e4849d128f264d8ff55d265f9beca3002,True
+S5-plain,2,1,stale_commitment,reject,ok=false,,261481,0x3822f48d9d263456561362fd3b3e2a7f5b0532174601695f804df4088b7c8f87,True
+S5-plain,2,16,tampered_last_message,reject,ok=false,,261493,0xcc3f3c2eb79d27490d9523f04f336249c1481c353111e9e659d373ac14782a46,True
+S5-plain,2,16,tampered_Abar,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S5-plain,2,16,handle_swap,reject,ok=false,,261517,0x28c7f5f84f92c4b23c979c4f0c424889b4b99004a6e000eb7e029108ff1b6445,True
+S5-plain,2,16,two_challenges,reject,ok=false,,261445,0x400fd29baa34a1b34f833554145ce3a25d71f2354f8061b1d5dda0ed2618721c,True
+S5-plain,2,16,wrong_issuer,reject,ok=false,,443425,0x02e186b28a02ab79eaaa862a1c98686808d6a2a35e6d5bbb39a38c9d8ca883ed,True
+S5-plain,2,16,stale_commitment,reject,ok=false,,261481,0x653cd7da54af6da30a9e5ba2c5b67b5b1f3e1e61a8a220f5934a39d96aa041c3,True
+S5-plain,2,256,tampered_last_message,reject,ok=false,,261469,0xfcd604bb3439d66e32b7103430bab5b15f9e0780b18d082bc73c9a41df42e231,True
+S5-plain,2,256,tampered_Abar,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S5-plain,2,256,handle_swap,reject,ok=false,,261481,0x4d868d9e0bde2d2af54c8af797d1e4ab001e17be7d96637f562c906059ba8aed,True
+S5-plain,2,256,two_challenges,reject,ok=false,,261457,0x079ece101497acf343c6df505e43bc6ea1cfcdde3561ee7cf3b58886ec7ea34e,True
+S5-plain,2,256,wrong_issuer,reject,ok=false,,443413,0xa29766d7bb4c7af8f07ac713607cc7f15c2e2be779b75f6adefa4bff1c3a091d,True
+S5-plain,2,256,stale_commitment,reject,ok=false,,261481,0x4c3d74e26489a04e7af89b1e762a0ebee935fdae4278439ef2351b7e6ff2b371,True
+S5-plain,2,1024,tampered_last_message,reject,ok=false,,261505,0x2fb2b59b91f3127708eecd786f36dc4b7af8193458a70c96cc93a6e1b4795ee6,True
+S5-plain,2,1024,tampered_Abar,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S5-plain,2,1024,handle_swap,reject,ok=false,,261469,0xe84de620fbe3dea897f97a02ebcd4c09a97b67f58f74179e4544d47c7d64c292,True
+S5-plain,2,1024,two_challenges,reject,ok=false,,261529,0xae0e7df8606b8d97df56b3dfb56a259934fdfb5bf04c09be030ef2c5d7b9e9c0,True
+S5-plain,2,1024,wrong_issuer,reject,ok=false,,443365,0x741355d3d81f67b5d718ba394adbdb4acc4d16be26e97f4bc5982695a4f8c3dc,True
+S5-plain,2,1024,stale_commitment,reject,ok=false,,261481,0x101aa15179dbbc58d5306687c1dac9d6f65bd1b44ff3d791c41885d5e4969b8a,True
+S5-plain,2,4094,tampered_last_message,reject,ok=false,,261433,0xa4dbbfc7d5b44f2717234a77500d86a8f054f67c4b3602ea7933084682fe9711,True
+S5-plain,2,4094,tampered_Abar,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S5-plain,2,4094,handle_swap,reject,ok=false,,261409,0xacc871b4f7c0ca44b24c9facd644a63e77d2d93bab46ebca24784b75ff328725,True
+S5-plain,2,4094,two_challenges,reject,ok=false,,261517,0x979c185b6ee22df708f690bdf367866f7e9c9616d15a1943b3892987a7b44a00,True
+S5-plain,2,4094,wrong_issuer,reject,ok=false,,443425,0x0000c3b6637120a39f6fc9df010eafcc94c805d698acb13b1cf7af3991ac2ff4,True
+S5-plain,2,4094,stale_commitment,reject,ok=false,,261469,0x82e1474363963fdd33ecb2be6a412347b2095af54a0aecf95c3420dda2e1b9a2,True
+S5-plain,5,1,tampered_last_message,reject,ok=false,,291930,0x9391ddc4e3385a4b8c696feee843b767e0972a5268c7333dde486bd4168d9a4e,True
+S5-plain,5,1,tampered_Abar,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S5-plain,5,1,handle_swap,reject,ok=false,,291894,0x627b915574c0e3acd43051439ca053b4b5d14829fd5366b869432a17944a2260,True
+S5-plain,5,1,two_challenges,reject,ok=false,,291930,0x8fb02612f94b3d130b5bf5bf6f6a513b847a4297648c81b0b79df6e99946b279,True
+S5-plain,5,1,wrong_issuer,reject,ok=false,,473834,0x65d81dd61734540a04e902c663e3aaca994f9e709c51adc4173eeed1993a3843,True
+S5-plain,5,1,stale_commitment,reject,ok=false,,291894,0x56d33082556451b78e221743ccc0544634bbcc95aee1aee90098a6b03b647002,True
+S5-plain,5,16,tampered_last_message,reject,ok=false,,291846,0x472d82ad12a53364b3a14ec4f7739dcea130655cc715d30eb15cf5125dfd3ec9,True
+S5-plain,5,16,tampered_Abar,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S5-plain,5,16,handle_swap,reject,ok=false,,291846,0x9581de2396b97be0b4cdb49ba62855d64ebd1c1137126a00694e5b5535552ba1,True
+S5-plain,5,16,two_challenges,reject,ok=false,,291870,0x883b3cc60b814dd59ff6e3b7dd647b39d0d69af0c286dad8495b6c747305070e,True
+S5-plain,5,16,wrong_issuer,reject,ok=false,,473822,0xbe683a9061cc4a4877cdacb4ae75aad6daf74fa6f863bb1e015b10b16e6a86eb,True
+S5-plain,5,16,stale_commitment,reject,ok=false,,291954,0xa1a01d4ff0fcdf356a32f88df792f90f7c9aa8c2834c3122178cb6f83f7e1ee3,True
+S5-plain,5,256,tampered_last_message,reject,ok=false,,291930,0xeb28439733f958a1195ef050768a79a521536e1c4489ff0d24dc6dd263fe9c36,True
+S5-plain,5,256,tampered_Abar,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S5-plain,5,256,handle_swap,reject,ok=false,,291882,0xc2d01138869dc3cdda3707b2b97ad6363af7e0cb9d566ec64808c0adcdd9e7e4,True
+S5-plain,5,256,two_challenges,reject,ok=false,,291906,0x3d9919cb6bffa064ea74d66339284e91322b7f43ff5fc39ad3b9555949160c98,True
+S5-plain,5,256,wrong_issuer,reject,ok=false,,473822,0x564ea298684c0522f821a97d3eb19e9803c355d4c434b2e653356b1470278866,True
+S5-plain,5,256,stale_commitment,reject,ok=false,,291918,0x0f030da1b3f15f5a6233c7cd5fb8c27c2b3f9ac43bdad0ad1e3ba5f1c182d83c,True
+S5-plain,5,1024,tampered_last_message,reject,ok=false,,291894,0x0b5077d8ed6621a434a39df55c685249070210ccbe00eb949632817647859140,True
+S5-plain,5,1024,tampered_Abar,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S5-plain,5,1024,handle_swap,reject,ok=false,,291894,0x8678c30441c0651fbb0a823e0b34a8d99bcc39257a2f3e1f2dd05cff8479006f,True
+S5-plain,5,1024,two_challenges,reject,ok=false,,291858,0xe0e61701fa6bdbd4f778d8ac6ea62c23f250730554801a72f6a032e729f56963,True
+S5-plain,5,1024,wrong_issuer,reject,ok=false,,473774,0x61f4cfe0a5a5b84a248f41e907ad7841bf5f0c4f5fc2e0b317a756bdd8ade103,True
+S5-plain,5,1024,stale_commitment,reject,ok=false,,291870,0xfa3faaa3ce9fa935a8ddb322209a282aad7a1d6809bcf224f29d5c0c8a9f0b67,True
+S5-plain,5,4094,tampered_last_message,reject,ok=false,,291894,0x57489faab0718876159d0af18e4fe64490a67b87b17b535a61242a551326aea7,True
+S5-plain,5,4094,tampered_Abar,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S5-plain,5,4094,handle_swap,reject,ok=false,,291942,0x493160cb80446a7efe1d23eab76cec15bc02585a68297696d721d7950441a1a7,True
+S5-plain,5,4094,two_challenges,reject,ok=false,,291894,0x3f1c37a0a55f2a14f0abe9380c2eb56c201dbd0e7d0ae1f06a0ab710c7db045e,True
+S5-plain,5,4094,wrong_issuer,reject,ok=false,,473822,0x394a57c32d3d2db49e77b47b4a1af694db671566c2b46dea452fbfa5c1253942,True
+S5-plain,5,4094,stale_commitment,reject,ok=false,,291882,0x28299ffe427f6ee2cf352bd76cb649876c6928c6263fc37c5fa13884c5ecc57a,True
+S5-plain,10,1,tampered_last_message,reject,ok=false,,341492,0xe83e6831f24137235f578c71a11f5e1d2ca696f9c2b3171adbdac80d09938ea3,True
+S5-plain,10,1,tampered_Abar,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S5-plain,10,1,handle_swap,reject,ok=false,,341564,0x0a9d0d210af70ebeedb3d6bbf9016bb51f9ed15bd0ae85959acefb04210cb965,True
+S5-plain,10,1,two_challenges,reject,ok=false,,341540,0x125ddaa51113b62ef74d87f3ecbff1d38b67539ed33baa8bfc4894671e663545,True
+S5-plain,10,1,wrong_issuer,reject,ok=false,,523542,0xc3abbedd4c79939d8376e81d604340a24ef294bb439784d30bdafa99735cddf9,True
+S5-plain,10,1,stale_commitment,reject,ok=false,,341576,0x95b4ac37b5cdd6ff0a9f59ab78b42b15fc59114e09314f32c45659e510dc9558,True
+S5-plain,10,16,tampered_last_message,reject,ok=false,,341552,0x130ce6e4a8d867fb0ebc1768a5fb0bca5441333f31d0b4c1f22ffee85c0c7ceb,True
+S5-plain,10,16,tampered_Abar,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S5-plain,10,16,handle_swap,reject,ok=false,,341504,0xa1c7ce83e9603f5b603808911a8cd6c0e8582c0b22df471e2014142d6001d02e,True
+S5-plain,10,16,two_challenges,reject,ok=false,,341564,0xe74b43ae0740125ce7019cb47b9acf423e202b95e17f06d6f617ea03229c2b88,True
+S5-plain,10,16,wrong_issuer,reject,ok=false,,523530,0x4ce0c22c45078495bd621d35fbb3fb65a81f96432d8eec73c68f0991f7009414,True
+S5-plain,10,16,stale_commitment,reject,ok=false,,341564,0x0598ab3122c876433b16b16d5ac2ff823588cd27aa013aca9b8ade91ce9fe948,True
+S5-plain,10,256,tampered_last_message,reject,ok=false,,341540,0x769349dbc505be120178281478e34e4f3c00798f0b8651f125c08609f78c3efa,True
+S5-plain,10,256,tampered_Abar,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S5-plain,10,256,handle_swap,reject,ok=false,,341576,0x0f51bd70db4e78c8eee0ed72932cd573f8da8dc63ef4bdf8b016867331192607,True
+S5-plain,10,256,two_challenges,reject,ok=false,,341516,0xf359f55522352ce42543b63441e9c82dc55cb361da3f35957426f44c93c8e209,True
+S5-plain,10,256,wrong_issuer,reject,ok=false,,523470,0x5a3b6ac67bd98ed6675e372595a37b2731938a0e3edc941a07fe505c3be9d915,True
+S5-plain,10,256,stale_commitment,reject,ok=false,,341516,0xadc039be046bdcfd978f261ef6dfe640693bbdbd56ef97b68ec80cf1a9913130,True
+S5-plain,10,1024,tampered_last_message,reject,ok=false,,341564,0xf163a1ef2dd0554d11b92e741f40943cd96a3858ff42f96dde1e49ecb4dc6600,True
+S5-plain,10,1024,tampered_Abar,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S5-plain,10,1024,handle_swap,reject,ok=false,,341612,0x54ecff806f4fbe590bbd8be3dcca22a733eb026d4bdf30fc7a1eda0a2bdff321,True
+S5-plain,10,1024,two_challenges,reject,ok=false,,341528,0xaf6745c650f0976b5b34c977cf98a37cb68face0b02644f267ee7224a4fdb0b7,True
+S5-plain,10,1024,wrong_issuer,reject,ok=false,,523470,0x9275cf90f6dcd17f061c5775c512062ac20296ef78ca3db04516dfe5cdfcb901,True
+S5-plain,10,1024,stale_commitment,reject,ok=false,,341588,0x6f75e789c7ff7c3dd88b20494a33f64853354c2ac03583dde8cb0edeb8b58160,True
+S5-plain,10,4094,tampered_last_message,reject,ok=false,,341576,0x60f42329a21018dfa627b10641da28ba9defaa699c4769afff764836150c506c,True
+S5-plain,10,4094,tampered_Abar,reject,revert,"VM Exception while processing transaction: reverted with custom error 'PrecompileFailed(""0x00000000000000000000000000000",,,True
+S5-plain,10,4094,handle_swap,reject,ok=false,,341576,0x9cd997b213d5accb802de10f8c7a87b7ed08ac5be03c48e71dc586af11d483af,True
+S5-plain,10,4094,two_challenges,reject,ok=false,,341552,0x5b39ba8d9f5bb8c25fae05a73561bbc256bda2d3b0027af5beb9a4ea1677a3b6,True
+S5-plain,10,4094,wrong_issuer,reject,ok=false,,523494,0x9a51c8e4cb4c02c1a922e39b1c0f6d1ecb5b126267cec6b260ab651b875e4bf3,True
+S5-plain,10,4094,stale_commitment,reject,ok=false,,341528,0xb1c3d2d6a7f650a4f2fccbdb26ebdac8be28ba4551103581e25c554a561e59d7,True
+S3,,1,tampered_proof,reject,ok=false,,778882,0xc85bc9bdc6b5f87277fb8d42cc2c46cd6562a5803583dca8dbac9bae8f536b04,True
+S3,,1,wrong_commitment,reject,ok=false,,236743,0xabba54eeb9b7edebf93d85c8ebdfd984db2ddf9e603998a29f901fd3bde0807d,True
+S3,,1,wrong_ctx,reject,ok=false,,236743,0xd30011b434dd0eaed473a34f00c1bd73a2cfbc7452588f42afcd68005561ac65,True
+S3,,1,noncanonical_public_input,reject,ok=false,,35133,0x14d8da18d291de1fc7d5a3b6ca65c1c911eacdf5888b12c19a92f0a88919f26f,True
+S3,,1,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S3,,1,revoked_handle_wrong_gap,reject,unprovable,Error: Assert Failed. Error in template GapMembership_82 line: 90,,,True
+S3,,1,stale_root,reject,ok=false,,236743,0x68b01e31310580127023f1a9d8bd8b2406cc24f71694e24df8b6f0173a5140eb,True
+S3,,16,tampered_proof,reject,ok=false,,778881,0x2285c9536a001f2db7c1b026bad7c447b5c2ccd3551377f3d1a5d48195f06baa,True
+S3,,16,wrong_commitment,reject,ok=false,,236707,0xdc3499d1d507bcc79a1a04a94e86056d5603a71e58ece330ea8f28443314e9f2,True
+S3,,16,wrong_ctx,reject,ok=false,,236707,0xdd365aeb450184cb872dc7cc6ec1495776ec7c47c35865c1923d5e9f3cdf64f3,True
+S3,,16,noncanonical_public_input,reject,ok=false,,35097,0x3d069b6847579eb124efc1ad3b818c053bf0e214b924bbf1f49ff1d4e7ee205b,True
+S3,,16,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S3,,16,revoked_handle_wrong_gap,reject,unprovable,Error: Assert Failed. Error in template GapMembership_82 line: 90,,,True
+S3,,16,stale_root,reject,ok=false,,236719,0x4e1778d553f0a6072e72416172b4dff8296fff91e6548699145e8d7a5063658c,True
+S3,,256,tampered_proof,reject,ok=false,,778880,0x5085c3d90d8348e15af53abbe6e0217293668f039b503966f4d3c18d34392a42,True
+S3,,256,wrong_commitment,reject,ok=false,,236695,0xf4f61ede2bdfad0673ef74ac64b58dc87af69e972f63fdca320eea0a9a6e58f6,True
+S3,,256,wrong_ctx,reject,ok=false,,236695,0x39547787540187e85ae2d66538622a2bb2efb6ea61cf373759b6fa2bb5552dc7,True
+S3,,256,noncanonical_public_input,reject,ok=false,,35097,0xdf0068fabbd575c600bceba93f7e8915c92255fd16111f5b534e45b1bfe3e0d6,True
+S3,,256,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S3,,256,revoked_handle_wrong_gap,reject,unprovable,Error: Assert Failed. Error in template GapMembership_82 line: 90,,,True
+S3,,256,stale_root,reject,ok=false,,236731,0x21fae7850f37ceb21ccd286433839cff0ea3af3883ccecb0694b0599a4ac9987,True
+S3,,1024,tampered_proof,reject,ok=false,,778881,0xc7265b96bba22297dfd8955e2f017709759e184bdab2fc460a7a098539a9be33,True
+S3,,1024,wrong_commitment,reject,ok=false,,236719,0x20422661fea47513682e52b068c2811406c82abde210ca905e0685330535f40f,True
+S3,,1024,wrong_ctx,reject,ok=false,,236719,0x97058d0850f1e335a9be2acf877a9db4e5e4237cbea778a04e0ed7a849bc1cc0,True
+S3,,1024,noncanonical_public_input,reject,ok=false,,35121,0x012db7322badab4e2e43de646e2a20b6d69db8c570768f8cc07d3728578a0426,True
+S3,,1024,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S3,,1024,revoked_handle_wrong_gap,reject,unprovable,Error: Assert Failed. Error in template GapMembership_82 line: 90,,,True
+S3,,1024,stale_root,reject,ok=false,,236731,0x8069a6b494a05e9c1a25c9428714ec0b8f438a5d9b92a4a493d9961c5d2dab97,True
+S3,,4094,tampered_proof,reject,ok=false,,778882,0x24ce007f06f3d8e3baee8947726cb4f1508a207ea084cfb777ff6b080f0fdde2,True
+S3,,4094,wrong_commitment,reject,ok=false,,236731,0xd4228c7952b9011ee839b9eee019ab468a42537ba5928e3a2fb79bfdc39a7283,True
+S3,,4094,wrong_ctx,reject,ok=false,,236731,0xdd4b2d073eabf3a0b0e4777b6c24816496008099e93e9c3deb544a7d6141dfee,True
+S3,,4094,noncanonical_public_input,reject,ok=false,,35121,0xc6560c11f539e6dfa391eba245ea7c8a25593e45059b8adaf51d0a0ebf988fbb,True
+S3,,4094,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S3,,4094,revoked_handle_wrong_gap,reject,unprovable,Error: Assert Failed. Error in template GapMembership_82 line: 90,,,True
+S3,,4094,stale_root,reject,ok=false,,236719,0xb85eda3f74dedff5003fc0c65c8d06d0d2f1f80d6af8caf177e62a54a472cdb3,True
+S6,2,1,tampered_proof,reject,ok=false,,778693,0x9fa61959621fb7eede7c92b270f99b27950ffd4ef4dac4d675d0993ae1181c64,True
+S6,2,1,wrong_ctx,reject,ok=false,,242764,0xc39efbbf9c597f881832a3a87141166cc72955b65a21b83b2fea72a0c80e6f6d,True
+S6,2,1,other_issuer_registry,reject,ok=false,,242764,0x9c0faec44edf8072894cd95d3710278317e9b7b681d69229a2acd3ad3ab6f35e,True
+S6,2,1,credential_from_other_issuer,reject,unprovable,Error: Assert Failed. Error in template ForceEqualIfEnabled_168 line: 56,,,True
+S6,2,1,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S6,2,1,stale_root,reject,ok=false,,242752,0xa5cecf93958f113ec9d5ebd0d6b040ba413b1aebef340ea31f844c5f3249f44d,True
+S6,2,16,tampered_proof,reject,ok=false,,778693,0x608ce315461b841678265b72c1e886994c9b2be38b31a9d8c112e2e7307a43de,True
+S6,2,16,wrong_ctx,reject,ok=false,,242776,0xe52dcc213cd2a595260ae965dd7181ef947834738327688f60b58db5421780dd,True
+S6,2,16,other_issuer_registry,reject,ok=false,,242776,0x2615992e36e5d829b12bcc30c02bcf4d82779a76390e76ba51b51e30eb7c1403,True
+S6,2,16,credential_from_other_issuer,reject,unprovable,Error: Assert Failed. Error in template ForceEqualIfEnabled_168 line: 56,,,True
+S6,2,16,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S6,2,16,stale_root,reject,ok=false,,242740,0x0786317c780c0068f946de49722158df5f3d6a35dda9a430ba3c0b1ab0e292f4,True
+S6,2,256,tampered_proof,reject,ok=false,,778693,0x3ea1ef5acc20bd450a28ff1a41e92fb7be3914b44e69c955dd17add264669cd0,True
+S6,2,256,wrong_ctx,reject,ok=false,,242776,0xbb47f181c5b95ae3e6cca578b71d500b6a1877642447945159d2a9dd5cdb4e8c,True
+S6,2,256,other_issuer_registry,reject,ok=false,,242776,0x03ffe6c50f741e3acdd8b2f70e69dd03c1bf6681493852f1cdcae949600a640f,True
+S6,2,256,credential_from_other_issuer,reject,unprovable,Error: Assert Failed. Error in template ForceEqualIfEnabled_168 line: 56,,,True
+S6,2,256,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S6,2,256,stale_root,reject,ok=false,,242764,0x174802300516a38ea47469fc7e839b6e37622a7ccb2a2ab81cae1c1e27fad8dd,True
+S6,2,1024,tampered_proof,reject,ok=false,,778693,0x5a4e17d6c9757ec2ab12f29c30a3a4db60a607a81d6f085b14700a0de2c88d19,True
+S6,2,1024,wrong_ctx,reject,ok=false,,242764,0x0e7626cfb1ea37c3bc9aa8234929b2c55e5cfbbd1820ad53d2d316e79e126db0,True
+S6,2,1024,other_issuer_registry,reject,ok=false,,242764,0xc6ec2a74c054d4255e7d5ec63604921d0068886ec852156be1a04a65766be0ca,True
+S6,2,1024,credential_from_other_issuer,reject,unprovable,Error: Assert Failed. Error in template ForceEqualIfEnabled_168 line: 56,,,True
+S6,2,1024,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S6,2,1024,stale_root,reject,ok=false,,242764,0x2de68b6ea690704b71478f5ff9172c26766e3f29e9d8d913795e15547825e868,True
+S6,2,4094,tampered_proof,reject,ok=false,,778693,0x04ed70fe1fe4067bcca6aea73e2b3145149d10c9c06078f5b41df9766a0b7643,True
+S6,2,4094,wrong_ctx,reject,ok=false,,242776,0xa13e5af6c4a4f032d438337e0f9b142578f943950550b69afcb601044aa939f9,True
+S6,2,4094,other_issuer_registry,reject,ok=false,,242776,0x766a75089ce724db9ad4a5f101564683292777ce441622eddc52479e8b89208a,True
+S6,2,4094,credential_from_other_issuer,reject,unprovable,Error: Assert Failed. Error in template ForceEqualIfEnabled_168 line: 56,,,True
+S6,2,4094,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S6,2,4094,stale_root,reject,ok=false,,242764,0x897b15eb54bec3402a760d876f9e391e4cc37dd5f61e92c285febcbd0086e8a3,True
+S6,5,1,tampered_proof,reject,ok=false,,778693,0xeb09d87007e09801b65df870633263e45d2f0960cfc2531f1e4ae649b7555264,True
+S6,5,1,wrong_ctx,reject,ok=false,,242764,0x38e546632cf4915ca3282e6f5b83f18a5258bb1f9014b70e6c5f1ad7c1e4b660,True
+S6,5,1,other_issuer_registry,reject,ok=false,,242764,0x7f12ef7bf8f7c1cea03b3f1914e174d38eef2ddc2f4ca88bd78ed15274e74c1d,True
+S6,5,1,credential_from_other_issuer,reject,unprovable,Error: Assert Failed. Error in template ForceEqualIfEnabled_98 line: 56,,,True
+S6,5,1,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S6,5,16,tampered_proof,reject,ok=false,,778693,0xd41af56ef5bc414a0253e2ee5510140558e6f23e745ed0c0cadf708136820963,True
+S6,5,16,wrong_ctx,reject,ok=false,,242776,0x5924e43fdf4555daef5d37cf118a9d7f83efbae476edad97c431854d93fbd7f0,True
+S6,5,16,other_issuer_registry,reject,ok=false,,242776,0x05253656cec8ddb120d931e5c4e4f7456ca27fd97ed6056aecb4a460e7bf3313,True
+S6,5,16,credential_from_other_issuer,reject,unprovable,Error: Assert Failed. Error in template ForceEqualIfEnabled_98 line: 56,,,True
+S6,5,16,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S6,5,256,tampered_proof,reject,ok=false,,778692,0x495065fce17bcd28d1ca28265d19148ae2b0d7e45d5098fb55cfb64a3220143e,True
+S6,5,256,wrong_ctx,reject,ok=false,,242752,0x56427667ebb328ef006472c32882f7664312365db87b1b6f6aeb50c993145979,True
+S6,5,256,other_issuer_registry,reject,ok=false,,242752,0xa978da80ceb3f4a4468a5982ccac65362f2495b8ebbc6a13d3196e25808127a2,True
+S6,5,256,credential_from_other_issuer,reject,unprovable,Error: Assert Failed. Error in template ForceEqualIfEnabled_98 line: 56,,,True
+S6,5,256,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S6,5,1024,tampered_proof,reject,ok=false,,778693,0x271697adde90f7149ef02d450dae195fe1c4cf84725691895f573a6fc452c6f5,True
+S6,5,1024,wrong_ctx,reject,ok=false,,242764,0xe18b5e77d2e437c9f8d136f54e15ec2db4748fcc809ebf43363a8faedef937b0,True
+S6,5,1024,other_issuer_registry,reject,ok=false,,242776,0x20d058e91dfe0d851c17fb8155106eb634c332a84c46bddd899f30f488ad4d15,True
+S6,5,1024,credential_from_other_issuer,reject,unprovable,Error: Assert Failed. Error in template ForceEqualIfEnabled_98 line: 56,,,True
+S6,5,1024,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S6,5,4094,tampered_proof,reject,ok=false,,778693,0x9591b9f5e7c0701efa86ba07cbf7d75a03cdf9e0e86b212d125788a60ab724da,True
+S6,5,4094,wrong_ctx,reject,ok=false,,242764,0x3966ab5e6338724f0d6a8b81c9bd299c253174306787a1cb68e46a9eb1626a7f,True
+S6,5,4094,other_issuer_registry,reject,ok=false,,242764,0xc8148b639564bc2bf08bae73b7ca0498e44736d87315e39fc1f092d32f1c3843,True
+S6,5,4094,credential_from_other_issuer,reject,unprovable,Error: Assert Failed. Error in template ForceEqualIfEnabled_98 line: 56,,,True
+S6,5,4094,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S6,10,1,tampered_proof,reject,ok=false,,778693,0x5ed9ca63c6e7a536ad16c0018ae1c02f62546e98187d027a34e1386a346d0725,True
+S6,10,1,wrong_ctx,reject,ok=false,,242776,0x41f1f8fb12b44efb7e94cf243824d5c4bddff6c3ce54eae7c46773af09574de5,True
+S6,10,1,other_issuer_registry,reject,ok=false,,242776,0x508dad31c21cba8c4ea982202743a0240f3741ffda1683cb7d477edf71076623,True
+S6,10,1,credential_from_other_issuer,reject,unprovable,Error: Assert Failed. Error in template ForceEqualIfEnabled_177 line: 56,,,True
+S6,10,1,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S6,10,16,tampered_proof,reject,ok=false,,778693,0x107381f32a0c2533ced14fa91c8794482e28cbd1d742190c916b69f1bf75cac4,True
+S6,10,16,wrong_ctx,reject,ok=false,,242776,0x65222624a903070ec5db46ef82e92a6cfb9e10729978b93cc870d1f965ee5959,True
+S6,10,16,other_issuer_registry,reject,ok=false,,242776,0xc42b8e3c8bbbeee08df79a2bbd0604b05d10c05820e5e7a1085e84055914df99,True
+S6,10,16,credential_from_other_issuer,reject,unprovable,Error: Assert Failed. Error in template ForceEqualIfEnabled_177 line: 56,,,True
+S6,10,16,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S6,10,256,tampered_proof,reject,ok=false,,778693,0x918a1fa9427943e5973354346d1f622734107857bdec204d43827f337fc533a9,True
+S6,10,256,wrong_ctx,reject,ok=false,,242776,0x85f45cde2ba2702a75fd7ef1aaa2fac262808afbc08785e578402f057a087ab5,True
+S6,10,256,other_issuer_registry,reject,ok=false,,242776,0x0ac451e5e2e4567fb452ac0bfb97a1841822e1e99308a6e0f94c8d87e8fa3de3,True
+S6,10,256,credential_from_other_issuer,reject,unprovable,Error: Assert Failed. Error in template ForceEqualIfEnabled_177 line: 56,,,True
+S6,10,256,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S6,10,1024,tampered_proof,reject,ok=false,,778693,0x5bf5482309d3c7e7ed4eba19176a8929e4b52ea459e817b625b9b69951816203,True
+S6,10,1024,wrong_ctx,reject,ok=false,,242764,0x8548dd4ff8392870cb26b0d0506621a323881db016d9b791fdf35b1363f9bfb7,True
+S6,10,1024,other_issuer_registry,reject,ok=false,,242764,0x99bdcdca633269644690cfbf799ca455add8b7b1684cb8f10b747331cabb5287,True
+S6,10,1024,credential_from_other_issuer,reject,unprovable,Error: Assert Failed. Error in template ForceEqualIfEnabled_177 line: 56,,,True
+S6,10,1024,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
+S6,10,4094,tampered_proof,reject,ok=false,,778693,0xe581c1092215ab8be1f40ed5b0ba93741400c5f9c05a3d3da1a137ef7ab14b40,True
+S6,10,4094,wrong_ctx,reject,ok=false,,242764,0x192a24825e470c1fd9c8a959e88cd8c9aac17fa6cb5b9b9262aa43e3b81aa253,True
+S6,10,4094,other_issuer_registry,reject,ok=false,,242764,0x4f97b1357a108a952f093e6ce762f42a66218795011e5b4e38a1503b2a3f3dc3,True
+S6,10,4094,credential_from_other_issuer,reject,unprovable,Error: Assert Failed. Error in template ForceEqualIfEnabled_177 line: 56,,,True
+S6,10,4094,revoked_handle_honest,reject,unprovable,handle is revoked: no gap contains it,,,True
