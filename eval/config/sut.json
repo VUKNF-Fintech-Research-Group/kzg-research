@@ -1,11 +1,11 @@
 {
-  "description": "Systems under test. Only S1 and S2 are runnable on 2026-11-13; S3-S6 are not in this repository yet.",
+  "description": "Systems under test (all runnable on Hardhat, 2026-11-13).",
   "systems": {
-    "S1": { "design": "Merkle, revealed ID (sorted range-leaf tree, lo < id < hi)", "contract": "contracts/MerkleRevocation.sol", "verify": "verifyNonRevocation(uint256 id, uint256 lo, uint256 hi, bytes32[] proof)", "update": "updateRoot(bytes32)", "scope": "revocation only", "hides_id": false, "public_inputs": 3, "status": "available" },
-    "S2": { "design": "KZG, revealed ID", "contract": "contracts/KZGRevocation.sol + contracts/KZGVerifier.sol", "verify": "verifyNonRevocation(bytes w, uint256 z, uint256 y)", "update": "updateCommitment(bytes)", "scope": "revocation only", "hides_id": false, "public_inputs": 2, "status": "available" },
-    "S3": { "design": "Merkle + Groth16, commitment to the handle", "scope": "revocation only", "hides_id": true, "status": "not in repository yet" },
-    "S4": { "design": "Pairing-accumulator non-membership proof", "scope": "revocation only", "hides_id": true, "status": "not in repository yet" },
-    "S5": { "design": "Accumulator proof + BBS presentation, joint challenge", "scope": "full presentation", "hides_id": true, "status": "not in repository yet" },
-    "S6": { "design": "Groth16 full presentation", "scope": "full presentation", "hides_id": true, "status": "not built" }
+    "S1": { "design": "Merkle, revealed ID (sorted range-leaf tree, lo < id < hi)", "contract": "contracts/MerkleRevocation.sol", "scope": "revocation only", "hides_id": false, "public_inputs": 3, "curve": "none (keccak256)" },
+    "S2": { "design": "KZG opening, revealed ID", "contract": "contracts/KZGRevocation.sol", "scope": "revocation only", "hides_id": false, "public_inputs": 2, "curve": "BLS12-381 (EIP-2537)" },
+    "S3": { "design": "Merkle + Groth16, Poseidon commitment to the handle", "contract": "contracts/eval/Groth16Registries.sol (MerkleGroth16Registry) + generated verifier per depth", "circuit": "eval/circuits/nonrev.circom NonRevMerkle(depth)", "scope": "revocation only", "hides_id": true, "public_inputs": 3, "curve": "BN254 (EIP-196/197)" },
+    "S4": { "design": "Pairing-accumulator non-membership proof (spec v0.3)", "contract": "contracts/eval/NonRevRegistry.sol", "variant": "contracts/eval/NonRevRegistryPlain.sol (plain Solidity)", "scope": "revocation only", "hides_id": true, "public_inputs": "C from storage, ctx", "curve": "BLS12-381 (EIP-2537)" },
+    "S5": { "design": "S4 + BBS presentation, joint challenge, shared handle response", "contract": "contracts/eval/NonRevBBSRegistry.sol", "variant": "contracts/eval/NonRevBBSRegistryPlain.sol", "messages": [2, 5, 10], "scope": "full presentation", "hides_id": true, "curve": "BLS12-381 (EIP-2537)" },
+    "S6": { "design": "Groth16 full presentation: EdDSA-Poseidon signature over L messages + Merkle non-membership of message 1", "contract": "contracts/eval/Groth16Registries.sol (Groth16PresentationRegistry) + generated verifier per L", "circuit": "eval/circuits/nonrev.circom FullPresentation(12, L)", "messages": [2, 5, 10], "scope": "full presentation", "hides_id": true, "public_inputs": 4, "curve": "BN254 (EIP-196/197)" }
   }
 }

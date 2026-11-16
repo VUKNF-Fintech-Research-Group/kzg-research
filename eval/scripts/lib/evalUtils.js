@@ -16,8 +16,11 @@ const EVAL = path.join(REPO_ROOT, "eval");
 const RAW = path.join(EVAL, "data", "raw");
 const INPUTS = path.join(EVAL, "data", "inputs");
 
-const PRECOMPILE_MIN = 0x0b;
+const PRECOMPILE_MIN = 0x0b; // EIP-2537 (mock check)
 const PRECOMPILE_MAX = 0x11;
+// Traced range: BN254 (EIP-196/197: 0x06 ecAdd, 0x07 ecMul, 0x08 pairing) and EIP-2537.
+const TRACE_MIN = 0x06;
+const TRACE_MAX = 0x11;
 // EIP-2929: precompiles are always warm, so a call to one costs 100 gas of access cost.
 const WARM_ACCESS = 100;
 
@@ -117,7 +120,7 @@ async function tracePrecompiles(provider, txHash) {
     if (s.op !== "STATICCALL" && s.op !== "CALL") continue;
     const stack = s.stack;
     const addr = parseInt(stack[stack.length - 2].slice(-40), 16);
-    if (addr < PRECOMPILE_MIN || addr > PRECOMPILE_MAX) continue;
+    if (addr < TRACE_MIN || addr > TRACE_MAX || addr === 0x09 || addr === 0x0a) continue;
     const next = logs[i + 1];
     check(next.depth === s.depth, `unexpected depth change after a precompile call in ${txHash}`);
     const consumed = s.gas - next.gas;

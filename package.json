@@ -14,19 +14,32 @@
     "eval:smoke": "npx hardhat run eval/scripts/smoke.js --network hardhat",
     "eval:verify": "npx hardhat run eval/scripts/sweep_verify.js --network hardhat",
     "eval:revoke": "npx hardhat run eval/scripts/sweep_revoke.js --network hardhat",
-    "eval:report": ".venv/bin/python eval/scripts/aggregate.py && .venv/bin/python eval/scripts/qc.py && .venv/bin/python eval/scripts/plot.py && .venv/bin/python eval/scripts/report.py"
+    "eval:report": ".venv/bin/python eval/scripts/aggregate.py && .venv/bin/python eval/scripts/qc.py && .venv/bin/python eval/scripts/plot.py && .venv/bin/python eval/scripts/report.py",
+    "eval:build-circuits": "node eval/scripts/build_circuits.js",
+    "eval:constants": ".venv/bin/python eval/reference/gen_constants.py",
+    "eval:inputs-zk": ".venv/bin/python eval/reference/gen_inputs_zk.py && .venv/bin/python eval/reference/gen_vectors.py",
+    "eval:vectors": "npx hardhat run eval/scripts/vectors.js --network hardhat",
+    "eval:s4s5": "npx hardhat run eval/scripts/sweep_s4s5.js --network hardhat",
+    "eval:g16": "npx hardhat run eval/scripts/sweep_g16.js --network hardhat",
+    "eval:timing": "node eval/scripts/timing.js && .venv/bin/python eval/reference/timing_native.py",
+    "test:reference": ".venv/bin/python -m pytest -q eval/reference"
   },
   "dependencies": {
     "@openzeppelin/contracts": "^5.0.0",
     "merkletreejs": "^0.3.11"
   },
   "devDependencies": {
+    "@noble/curves": "1.9.7",
     "@nomicfoundation/hardhat-chai-matchers": "^2.1.2",
     "@nomicfoundation/hardhat-ethers": "^3.0.0",
     "@nomicfoundation/hardhat-verify": "^2.1.3",
     "chai": "^4.3.7",
+    "circom2": "0.2.23",
+    "circomlib": "2.0.5",
+    "circomlibjs": "0.1.7",
     "dotenv": "^17.4.0",
     "ethers": "^6.0.0",
-    "hardhat": "^2.22.0"
+    "hardhat": "^2.22.0",
+    "snarkjs": "0.7.6"
   }
 }

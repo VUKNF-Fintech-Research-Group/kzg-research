@@ -68,3 +68,7 @@ npm-debug.log*
 *.tmp
 *.temp
 .cache/
+
+# EXP-001 circuit build outputs (large; regenerate with node eval/scripts/build_circuits.js)
+eval/circuits/build/
+contracts/eval/groth16/
