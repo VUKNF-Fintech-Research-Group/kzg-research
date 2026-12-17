@@ -1,0 +1,19 @@
+design,sut,L,N,scope,gas,gas_price_gwei,eth_price_usd,usd_per_verification
+S1,S1,,1024,revocation only,39750.0,1,3000,0.11925
+S1,S1,,1024,revocation only,39750.0,5,3000,0.59625
+S1,S1,,1024,revocation only,39750.0,20,3000,2.385
+S2,S2,,1024,revocation only,179799.0,1,3000,0.539397
+S2,S2,,1024,revocation only,179799.0,5,3000,2.696985
+S2,S2,,1024,revocation only,179799.0,20,3000,10.78794
+S3,S3,,1024,revocation only,236731.0,1,3000,0.710193
+S3,S3,,1024,revocation only,236731.0,5,3000,3.550965
+S3,S3,,1024,revocation only,236731.0,20,3000,14.20386
+S4,S4,,1024,revocation only,249836.0,1,3000,0.749508
+S4,S4,,1024,revocation only,249836.0,5,3000,3.74754
+S4,S4,,1024,revocation only,249836.0,20,3000,14.99016
+S5 (L=2),S5,2,1024,full presentation,398286.0,1,3000,1.194858
+S5 (L=2),S5,2,1024,full presentation,398286.0,5,3000,5.97429
+S5 (L=2),S5,2,1024,full presentation,398286.0,20,3000,23.89716
+S6 (L=2),S6,2,1024,full presentation,242752.0,1,3000,0.728256
+S6 (L=2),S6,2,1024,full presentation,242752.0,5,3000,3.64128
+S6 (L=2),S6,2,1024,full presentation,242752.0,20,3000,14.56512

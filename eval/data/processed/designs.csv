@@ -1,0 +1,7 @@
+sut,design,scope,hides_id,verifier_backend,M10_setup_trust,M11_capacity
+S1,"Merkle, revealed ID",revocation only,False,none (keccak only),trusted issuer,unbounded (tree depth)
+S2,"KZG, revealed ID",revocation only,False,eip2537,universal ceremony (EIP-4844),"4,095 per polynomial (off-chain bound)"
+S3,"Merkle + Groth16, committed handle",revocation only,True,eip196/197 (BN254),per-circuit ceremony,"2^depth - 1 (circuit depth; 4,095 at depth 12)"
+S4,Accumulator non-membership proof,revocation only,True,eip2537,universal ceremony (EIP-4844),"4,094 (enforced on-chain)"
+S5,Accumulator proof + BBS presentation,full presentation,True,eip2537,universal ceremony (EIP-4844),"4,094 (enforced on-chain)"
+S6,Groth16 full presentation (EdDSA + Merkle),full presentation,True,eip196/197 (BN254),per-circuit ceremony,"4,095 at depth 12 (circuit)"

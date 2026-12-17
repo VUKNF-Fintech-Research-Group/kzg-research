@@ -1,0 +1,54 @@
+ratio,N,base,value,reference
+(S4 - S3) / S3 verify gas,1,S3,0.0553,0.0466
+S4 / S1 verify gas,1,S1,8.687,6.46-8.63
+S2 / S1 verify gas,1,S1,6.252,
+S5(L=2) / S4 verify gas,1,S4,1.594,1.57-1.85
+"(S5 - S6) / S6 verify gas, L=2",1,S6,0.6407,
+S5(L=5) / S4 verify gas,1,S4,1.704,1.57-1.85
+"(S5 - S6) / S6 verify gas, L=5",1,S6,0.7535,
+S5(L=10) / S4 verify gas,1,S4,1.883,1.57-1.85
+"(S5 - S6) / S6 verify gas, L=10",1,S6,0.9376,
+S4-plain / S4 verify gas (implementation sensitivity),1,S4,1.0926,
+(S4 - S3) / S3 verify gas,16,S3,0.0552,0.0466
+S4 / S1 verify gas,16,S1,7.743,6.46-8.63
+S2 / S1 verify gas,16,S1,5.573,
+S5(L=2) / S4 verify gas,16,S4,1.594,1.57-1.85
+"(S5 - S6) / S6 verify gas, L=2",16,S6,0.6406,
+S5(L=5) / S4 verify gas,16,S4,1.704,1.57-1.85
+"(S5 - S6) / S6 verify gas, L=5",16,S6,0.7537,
+S5(L=10) / S4 verify gas,16,S4,1.883,1.57-1.85
+"(S5 - S6) / S6 verify gas, L=10",16,S6,0.9375,
+S4-plain / S4 verify gas (implementation sensitivity),16,S4,1.0928,
+(S4 - S3) / S3 verify gas,256,S3,0.0553,0.0466
+S4 / S1 verify gas,256,S1,6.72,6.46-8.63
+S2 / S1 verify gas,256,S1,4.836,
+S5(L=2) / S4 verify gas,256,S4,1.594,1.57-1.85
+"(S5 - S6) / S6 verify gas, L=2",256,S6,0.6406,
+S5(L=5) / S4 verify gas,256,S4,1.704,1.57-1.85
+"(S5 - S6) / S6 verify gas, L=5",256,S6,0.7536,
+S5(L=10) / S4 verify gas,256,S4,1.883,1.57-1.85
+"(S5 - S6) / S6 verify gas, L=10",256,S6,0.9377,
+S4-plain / S4 verify gas (implementation sensitivity),256,S4,1.0926,
+(S4 - S3) / S3 verify gas,1024,S3,0.0554,0.0466
+S4 / S1 verify gas,1024,S1,6.285,6.46-8.63
+S2 / S1 verify gas,1024,S1,4.523,
+S5(L=2) / S4 verify gas,1024,S4,1.594,1.57-1.85
+"(S5 - S6) / S6 verify gas, L=2",1024,S6,0.6407,
+S5(L=5) / S4 verify gas,1024,S4,1.704,1.57-1.85
+"(S5 - S6) / S6 verify gas, L=5",1024,S6,0.7536,
+S5(L=10) / S4 verify gas,1024,S4,1.883,1.57-1.85
+"(S5 - S6) / S6 verify gas, L=10",1024,S6,0.9375,
+S4-plain / S4 verify gas (implementation sensitivity),1024,S4,1.0925,
+(S4 - S3) / S3 verify gas,4094,S3,0.0554,0.0466
+S4 / S1 verify gas,4094,S1,6.089,6.46-8.63
+S2 / S1 verify gas,4094,S1,4.382,
+S5(L=2) / S4 verify gas,4094,S4,1.594,1.57-1.85
+"(S5 - S6) / S6 verify gas, L=2",4094,S6,0.6407,
+S5(L=5) / S4 verify gas,4094,S4,1.704,1.57-1.85
+"(S5 - S6) / S6 verify gas, L=5",4094,S6,0.7536,
+S5(L=10) / S4 verify gas,4094,S4,1.883,1.57-1.85
+"(S5 - S6) / S6 verify gas, L=10",4094,S6,0.9376,
+S4-plain / S4 verify gas (implementation sensitivity),4094,S4,1.0925,
+"S6 prover / S5 prover (JS), L=2",1024,S5 prover,10.11,
+"S6 prover / S5 prover (JS), L=5",1024,S5 prover,8.09,
+"S6 prover / S5 prover (JS), L=10",1024,S5 prover,6.22,

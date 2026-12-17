@@ -1,0 +1,63 @@
+metric,sut,design,N,L,mode,depth,platform,runs,median_ms,q1_ms,q3_ms,cv,cpu,run
+M7_prover,S3,S3,1,,,1,laptop JS (Node),30,148.5975,146.699,155.2981,0.0577,Apple M4,timing
+M7_prover,S3,S3,1024,,,11,laptop JS (Node),30,302.6097,295.1187,307.571,0.1629,Apple M4,timing
+M7_prover,S3,S3,16,,,5,laptop JS (Node),30,184.9396,182.1753,189.1835,0.0593,Apple M4,timing
+M7_prover,S3,S3,256,,,9,laptop JS (Node),30,279.115,277.6877,281.8185,0.0534,Apple M4,timing
+M7_prover,S3,S3,4094,,,12,laptop JS (Node),30,301.6646,300.2998,304.627,0.0157,Apple M4,timing
+M7_prover,S4,S4,1024,,,,laptop JS (Node),30,28.4895,28.3614,28.6702,0.0101,Apple M4,timing
+M7_prover,S5,S5 (L=10),1024,10,,,laptop JS (Node),30,97.0382,96.0936,98.3277,0.045,Apple M4,timing
+M7_prover,S5,S5 (L=2),1024,2,,,laptop JS (Node),30,55.9049,55.4685,56.1404,0.0077,Apple M4,timing
+M7_prover,S5,S5 (L=5),1024,5,,,laptop JS (Node),30,70.7678,70.097,71.0756,0.0146,Apple M4,timing
+M7_prover,S6,S6 (L=10),1024,10,,12,laptop JS (Node),30,603.3671,599.6903,607.5398,0.031,Apple M4,timing
+M7_prover,S6,S6 (L=2),1024,2,,12,laptop JS (Node),30,565.4471,562.4964,567.8831,0.0324,Apple M4,timing
+M7_prover,S6,S6 (L=5),1024,5,,12,laptop JS (Node),30,572.8586,567.8044,577.5611,0.0102,Apple M4,timing
+M8_holder_update,S1,S1,1,,after_one_revocation,,laptop JS (Node),30,0.1133,0.1109,0.1157,0.0976,Apple M4,timing
+M8_holder_update,S1,S1,1024,,after_one_revocation,,laptop JS (Node),30,28.6551,28.5497,28.7747,0.0058,Apple M4,timing
+M8_holder_update,S1,S1,16,,after_one_revocation,,laptop JS (Node),30,0.5204,0.5171,0.5231,0.0132,Apple M4,timing
+M8_holder_update,S1,S1,256,,after_one_revocation,,laptop JS (Node),30,7.1405,7.104,7.1686,0.0075,Apple M4,timing
+M8_holder_update,S1,S1,4094,,after_one_revocation,,laptop JS (Node),30,115.9145,115.5247,116.4587,0.0082,Apple M4,timing
+M8_holder_update,S3,S3,1,,after_one_revocation,,laptop JS (Node),30,0.2809,0.2798,0.2818,0.3282,Apple M4,timing
+M8_holder_update,S3,S3,1024,,after_one_revocation,,laptop JS (Node),30,147.3069,146.3403,147.7201,0.0058,Apple M4,timing
+M8_holder_update,S3,S3,16,,after_one_revocation,,laptop JS (Node),30,2.2799,2.2778,2.2858,0.0044,Apple M4,timing
+M8_holder_update,S3,S3,256,,after_one_revocation,,laptop JS (Node),30,36.8101,36.7416,36.8691,0.0043,Apple M4,timing
+M8_holder_update,S3,S3,4094,,after_one_revocation,,laptop JS (Node),30,402.561,399.1064,404.0362,0.0214,Apple M4,timing
+M8_holder_update,S4,S4,1,,after_one_revocation,,laptop JS (Node),30,2.3813,2.3672,2.4202,0.0741,Apple M4,timing
+M8_holder_update,S4,S4,1,,full_recompute,,laptop JS (Node),30,692.5038,685.429,698.1465,0.0198,Apple M4,timing
+M8_holder_update,S4,S4,1024,,after_one_revocation,,laptop JS (Node),30,2.4292,2.3995,2.4638,0.0245,Apple M4,timing
+M8_holder_update,S4,S4,1024,,full_recompute,,laptop JS (Node),30,1778.0327,1768.8517,1783.7718,0.0064,Apple M4,timing
+M8_holder_update,S4,S4,16,,after_one_revocation,,laptop JS (Node),30,2.4458,2.4358,2.4662,0.0092,Apple M4,timing
+M8_holder_update,S4,S4,16,,full_recompute,,laptop JS (Node),30,699.2577,693.5602,702.6132,0.0104,Apple M4,timing
+M8_holder_update,S4,S4,256,,after_one_revocation,,laptop JS (Node),30,2.412,2.3775,2.4407,0.0241,Apple M4,timing
+M8_holder_update,S4,S4,256,,full_recompute,,laptop JS (Node),30,965.0315,942.1782,970.9367,0.0213,Apple M4,timing
+M8_holder_update,S4,S4,4094,,after_one_revocation,,laptop JS (Node),30,2.4343,2.3707,2.451,0.0217,Apple M4,timing
+M8_holder_update,S4,S4,4094,,full_recompute,,laptop JS (Node),30,5147.8268,5085.4735,5204.9137,0.022,Apple M4,timing
+M9_registry_update,S1,S1,1,,,,laptop JS (Node),30,0.0821,0.0814,0.083,0.0157,Apple M4,timing
+M9_registry_update,S1,S1,1024,,,,laptop JS (Node),30,29.1468,29.0263,29.249,0.0057,Apple M4,timing
+M9_registry_update,S1,S1,16,,,,laptop JS (Node),30,0.4935,0.4915,0.4961,0.0068,Apple M4,timing
+M9_registry_update,S1,S1,256,,,,laptop JS (Node),30,7.1158,7.081,7.1483,0.0049,Apple M4,timing
+M9_registry_update,S1,S1,4094,,,,laptop JS (Node),30,116.3263,115.8952,116.9546,0.0068,Apple M4,timing
+M9_registry_update,S3,S3,1,,,,laptop JS (Node),30,0.2787,0.2766,0.2806,0.0083,Apple M4,timing
+M9_registry_update,S3,S3,1024,,,,laptop JS (Node),30,146.4007,145.6058,147.1105,0.0079,Apple M4,timing
+M9_registry_update,S3,S3,16,,,,laptop JS (Node),30,2.2722,2.2694,2.2836,0.0052,Apple M4,timing
+M9_registry_update,S3,S3,256,,,,laptop JS (Node),30,36.7322,36.6989,36.7738,0.0035,Apple M4,timing
+M9_registry_update,S3,S3,4094,,,,laptop JS (Node),30,404.213,402.5819,405.5801,0.0305,Apple M4,timing
+M9_registry_update,S4,S4,1,,,,laptop JS (Node),30,680.9458,676.8268,686.8021,0.0127,Apple M4,timing
+M9_registry_update,S4,S4,1024,,,,laptop JS (Node),30,682.8909,675.3839,686.0591,0.0101,Apple M4,timing
+M9_registry_update,S4,S4,16,,,,laptop JS (Node),30,663.0967,661.2174,666.0383,0.0073,Apple M4,timing
+M9_registry_update,S4,S4,256,,,,laptop JS (Node),30,673.4843,665.0084,678.2571,0.0127,Apple M4,timing
+M9_registry_update,S4,S4,4094,,,,laptop JS (Node),30,690.3352,685.0834,700.6516,0.0291,Apple M4,timing
+M8_holder_update,S4,S4,1,,full_recompute_from_evals,,native (c-kzg via Python binding),30,26.3367,26.281,26.4281,0.0048,Apple M4,timing_native
+M8_holder_update,S4,S4,1024,,full_recompute_from_evals,,native (c-kzg via Python binding),30,26.3924,26.3373,26.5169,0.0045,Apple M4,timing_native
+M8_holder_update,S4,S4,16,,full_recompute_from_evals,,native (c-kzg via Python binding),30,26.3347,26.2508,27.068,0.05,Apple M4,timing_native
+M8_holder_update,S4,S4,256,,full_recompute_from_evals,,native (c-kzg via Python binding),30,26.6446,26.6192,26.7322,0.0102,Apple M4,timing_native
+M8_holder_update,S4,S4,4094,,full_recompute_from_evals,,native (c-kzg via Python binding),30,26.2585,26.2256,26.3413,0.0044,Apple M4,timing_native
+M9_commit_only,S4,S4,1,,,,native (c-kzg via Python binding),30,26.0414,25.8845,26.4017,0.0197,Apple M4,timing_native
+M9_commit_only,S4,S4,1024,,,,native (c-kzg via Python binding),30,26.014,25.9518,26.1156,0.0051,Apple M4,timing_native
+M9_commit_only,S4,S4,16,,,,native (c-kzg via Python binding),30,25.8211,25.8003,25.8538,0.0019,Apple M4,timing_native
+M9_commit_only,S4,S4,256,,,,native (c-kzg via Python binding),30,26.1821,26.1077,26.2206,0.0093,Apple M4,timing_native
+M9_commit_only,S4,S4,4094,,,,native (c-kzg via Python binding),30,25.8183,25.7922,25.8329,0.0028,Apple M4,timing_native
+M9_registry_update,S4,S4,1,,,,native (c-kzg via Python binding),30,27.7001,27.5309,27.8062,0.0062,Apple M4,timing_native
+M9_registry_update,S4,S4,1024,,,,native (c-kzg via Python binding),30,27.5251,27.4752,27.6118,0.0044,Apple M4,timing_native
+M9_registry_update,S4,S4,16,,,,native (c-kzg via Python binding),30,27.4785,27.441,27.4915,0.0038,Apple M4,timing_native
+M9_registry_update,S4,S4,256,,,,native (c-kzg via Python binding),30,27.5473,27.4488,27.6017,0.0053,Apple M4,timing_native
+M9_registry_update,S4,S4,4094,,,,native (c-kzg via Python binding),30,27.5145,27.4272,27.6188,0.0051,Apple M4,timing_native

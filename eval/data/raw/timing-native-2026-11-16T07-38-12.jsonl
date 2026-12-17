@@ -1,0 +1,451 @@
+{"type": "run", "script": "timing_native", "platform": "native (c-kzg via Python binding)", "python": "3.14.4", "ckzg": "2.1.8", "cpu": "Apple M4", "cores": 10, "os": "Darwin 15.5", "commit": "5308d82451172a8234a5a1f167e799ebd82fd151", "finished_utc": "2026-11-16T07:38:12.589988+00:00", "runs": 30, "warmups": 2}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 0, "reps_per_sample": 1, "ms": 27.870042016729712}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 1, "reps_per_sample": 1, "ms": 27.719540987163782}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 2, "reps_per_sample": 1, "ms": 28.013709001243114}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 3, "reps_per_sample": 1, "ms": 27.766624989453703}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 4, "reps_per_sample": 1, "ms": 27.90074999211356}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 5, "reps_per_sample": 1, "ms": 27.87954203085974}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 6, "reps_per_sample": 1, "ms": 27.93016697978601}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 7, "reps_per_sample": 1, "ms": 27.698958001565188}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 8, "reps_per_sample": 1, "ms": 27.75958296842873}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 9, "reps_per_sample": 1, "ms": 27.544041047804058}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 10, "reps_per_sample": 1, "ms": 27.437290991656482}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 11, "reps_per_sample": 1, "ms": 27.547125006094575}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 12, "reps_per_sample": 1, "ms": 27.85816602408886}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 13, "reps_per_sample": 1, "ms": 27.862042014021426}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 14, "reps_per_sample": 1, "ms": 27.819333015941083}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 15, "reps_per_sample": 1, "ms": 27.74754201527685}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 16, "reps_per_sample": 1, "ms": 27.71658299025148}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 17, "reps_per_sample": 1, "ms": 27.73254195926711}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 18, "reps_per_sample": 1, "ms": 27.698083024006337}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 19, "reps_per_sample": 1, "ms": 27.64633297920227}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 20, "reps_per_sample": 1, "ms": 27.488542022183537}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 21, "reps_per_sample": 1, "ms": 27.526540972758085}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 22, "reps_per_sample": 1, "ms": 27.43933303281665}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 23, "reps_per_sample": 1, "ms": 27.4385410011746}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 24, "reps_per_sample": 1, "ms": 27.403917047195137}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 25, "reps_per_sample": 1, "ms": 27.496457973029464}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 26, "reps_per_sample": 1, "ms": 27.45237504132092}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 27, "reps_per_sample": 1, "ms": 27.63008401961997}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 28, "reps_per_sample": 1, "ms": 27.701209008228034}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 29, "reps_per_sample": 1, "ms": 27.683000022079796}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 0, "reps_per_sample": 1, "ms": 26.10675001051277}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 1, "reps_per_sample": 1, "ms": 25.907042028848082}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 2, "reps_per_sample": 1, "ms": 25.939749961253256}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 3, "reps_per_sample": 1, "ms": 26.27179102273658}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 4, "reps_per_sample": 1, "ms": 25.97612503450364}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 5, "reps_per_sample": 1, "ms": 25.885790993925184}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 6, "reps_per_sample": 1, "ms": 25.924041983671486}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 7, "reps_per_sample": 1, "ms": 25.779167015571147}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 8, "reps_per_sample": 1, "ms": 25.867875025141984}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 9, "reps_per_sample": 1, "ms": 26.723042014054954}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 10, "reps_per_sample": 1, "ms": 26.886084000580013}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 11, "reps_per_sample": 1, "ms": 27.623458008747548}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 12, "reps_per_sample": 1, "ms": 26.6449170303531}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 13, "reps_per_sample": 1, "ms": 27.10987499449402}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 14, "reps_per_sample": 1, "ms": 26.414666965138167}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 15, "reps_per_sample": 1, "ms": 26.36279200669378}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 16, "reps_per_sample": 1, "ms": 26.32891701068729}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 17, "reps_per_sample": 1, "ms": 26.257999998051673}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 18, "reps_per_sample": 1, "ms": 26.34520799620077}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 19, "reps_per_sample": 1, "ms": 26.186333037912846}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 20, "reps_per_sample": 1, "ms": 26.507249975111336}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 21, "reps_per_sample": 1, "ms": 27.698749967385083}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 22, "reps_per_sample": 1, "ms": 25.97083296859637}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 23, "reps_per_sample": 1, "ms": 25.89699998497963}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 24, "reps_per_sample": 1, "ms": 25.884041970130056}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 25, "reps_per_sample": 1, "ms": 25.88204201310873}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 26, "reps_per_sample": 1, "ms": 25.839124980848283}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 27, "reps_per_sample": 1, "ms": 25.867249991279095}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 28, "reps_per_sample": 1, "ms": 25.801374984439462}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1, "platform": "native (c-kzg)", "run": 29, "reps_per_sample": 1, "ms": 25.797040958423167}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 0, "reps_per_sample": 1, "ms": 26.340457960031927}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 1, "reps_per_sample": 1, "ms": 26.245124987326562}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 2, "reps_per_sample": 1, "ms": 26.31824999116361}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 3, "reps_per_sample": 1, "ms": 26.266375032719225}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 4, "reps_per_sample": 1, "ms": 26.290375040844083}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 5, "reps_per_sample": 1, "ms": 26.252167008351535}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 6, "reps_per_sample": 1, "ms": 26.251083007082343}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 7, "reps_per_sample": 1, "ms": 26.2887499993667}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 8, "reps_per_sample": 1, "ms": 26.357166992966086}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 9, "reps_per_sample": 1, "ms": 26.23725001467392}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 10, "reps_per_sample": 1, "ms": 26.25549997901544}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 11, "reps_per_sample": 1, "ms": 26.212249998934567}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 12, "reps_per_sample": 1, "ms": 26.325875020120293}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 13, "reps_per_sample": 1, "ms": 26.468124997336417}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 14, "reps_per_sample": 1, "ms": 26.57537499908358}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 15, "reps_per_sample": 1, "ms": 26.550125039648265}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 16, "reps_per_sample": 1, "ms": 26.479375024791807}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 17, "reps_per_sample": 1, "ms": 26.47433296078816}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 18, "reps_per_sample": 1, "ms": 26.745124952867627}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 19, "reps_per_sample": 1, "ms": 26.61883400287479}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 20, "reps_per_sample": 1, "ms": 26.438458007760346}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 21, "reps_per_sample": 1, "ms": 26.332916982937604}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 22, "reps_per_sample": 1, "ms": 26.370165986008942}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 23, "reps_per_sample": 1, "ms": 26.353249966632575}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 24, "reps_per_sample": 1, "ms": 26.278458011802286}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 25, "reps_per_sample": 1, "ms": 26.396874978672713}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 26, "reps_per_sample": 1, "ms": 26.32408303907141}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 27, "reps_per_sample": 1, "ms": 26.3307910063304}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 28, "reps_per_sample": 1, "ms": 26.354833971709013}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 29, "reps_per_sample": 1, "ms": 26.3448340119794}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 0, "reps_per_sample": 1, "ms": 27.799167030025274}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 1, "reps_per_sample": 1, "ms": 27.841166011057794}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 2, "reps_per_sample": 1, "ms": 27.529667015187442}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 3, "reps_per_sample": 1, "ms": 27.52787503413856}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 4, "reps_per_sample": 1, "ms": 27.482082950882614}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 5, "reps_per_sample": 1, "ms": 27.47575001558289}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 6, "reps_per_sample": 1, "ms": 27.48487499775365}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 7, "reps_per_sample": 1, "ms": 27.48866699403152}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 8, "reps_per_sample": 1, "ms": 27.534082997590303}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 9, "reps_per_sample": 1, "ms": 27.456500043626875}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 10, "reps_per_sample": 1, "ms": 27.491125045344234}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 11, "reps_per_sample": 1, "ms": 27.444541978184134}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 12, "reps_per_sample": 1, "ms": 27.48120902106166}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 13, "reps_per_sample": 1, "ms": 27.394541015382856}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 14, "reps_per_sample": 1, "ms": 27.508750034030527}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 15, "reps_per_sample": 1, "ms": 27.387041016481817}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 16, "reps_per_sample": 1, "ms": 27.323958987835795}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 17, "reps_per_sample": 1, "ms": 27.358416002243757}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 18, "reps_per_sample": 1, "ms": 27.404499996919185}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 19, "reps_per_sample": 1, "ms": 27.481374971102923}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 20, "reps_per_sample": 1, "ms": 27.449249988421798}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 21, "reps_per_sample": 1, "ms": 27.422290993854403}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 22, "reps_per_sample": 1, "ms": 27.449582994449884}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 23, "reps_per_sample": 1, "ms": 27.45595801388845}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 24, "reps_per_sample": 1, "ms": 27.395833982154727}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 25, "reps_per_sample": 1, "ms": 27.501625008881092}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 26, "reps_per_sample": 1, "ms": 27.43979200022295}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 27, "reps_per_sample": 1, "ms": 27.48787502059713}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 28, "reps_per_sample": 1, "ms": 27.491667016875}
+{"metric": "M9_registry_update", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 29, "reps_per_sample": 1, "ms": 27.44733402505517}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 0, "reps_per_sample": 1, "ms": 25.816540990490466}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 1, "reps_per_sample": 1, "ms": 25.800167000852525}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 2, "reps_per_sample": 1, "ms": 25.79729101853445}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 3, "reps_per_sample": 1, "ms": 25.828708021435887}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 4, "reps_per_sample": 1, "ms": 25.81637498224154}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 5, "reps_per_sample": 1, "ms": 25.81233304226771}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 6, "reps_per_sample": 1, "ms": 25.922250002622604}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 7, "reps_per_sample": 1, "ms": 25.90620901901275}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 8, "reps_per_sample": 1, "ms": 25.867249991279095}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 9, "reps_per_sample": 1, "ms": 25.864292052574456}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 10, "reps_per_sample": 1, "ms": 25.848457997199148}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 11, "reps_per_sample": 1, "ms": 25.850083969999105}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 12, "reps_per_sample": 1, "ms": 25.791292020585388}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 13, "reps_per_sample": 1, "ms": 25.8119169739075}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 14, "reps_per_sample": 1, "ms": 25.718749966472387}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 15, "reps_per_sample": 1, "ms": 25.727625004947186}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 16, "reps_per_sample": 1, "ms": 25.76254098676145}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 17, "reps_per_sample": 1, "ms": 25.919249979779124}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 18, "reps_per_sample": 1, "ms": 25.85508400807157}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 19, "reps_per_sample": 1, "ms": 25.824250013101846}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 20, "reps_per_sample": 1, "ms": 25.80050000688061}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 21, "reps_per_sample": 1, "ms": 25.80429200315848}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 22, "reps_per_sample": 1, "ms": 25.845457974355668}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 23, "reps_per_sample": 1, "ms": 25.792499945964664}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 24, "reps_per_sample": 1, "ms": 25.818000023718923}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 25, "reps_per_sample": 1, "ms": 25.829582998994738}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 26, "reps_per_sample": 1, "ms": 25.880665984004736}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 27, "reps_per_sample": 1, "ms": 25.904708018060774}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 28, "reps_per_sample": 1, "ms": 25.83366702310741}
+{"metric": "M9_commit_only", "sut": "S4", "N": 16, "platform": "native (c-kzg)", "run": 29, "reps_per_sample": 1, "ms": 25.800000003073364}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 0, "reps_per_sample": 1, "ms": 26.299625053070486}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 1, "reps_per_sample": 1, "ms": 26.22520801378414}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 2, "reps_per_sample": 1, "ms": 26.269374997355044}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 3, "reps_per_sample": 1, "ms": 26.233166980091482}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 4, "reps_per_sample": 1, "ms": 26.199165964499116}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 5, "reps_per_sample": 1, "ms": 26.19725000113249}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 6, "reps_per_sample": 1, "ms": 26.167916017584503}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 7, "reps_per_sample": 1, "ms": 26.20433398988098}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 8, "reps_per_sample": 1, "ms": 28.382333053741604}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 9, "reps_per_sample": 1, "ms": 28.55783299310133}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 10, "reps_per_sample": 1, "ms": 32.64012502040714}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 11, "reps_per_sample": 1, "ms": 29.53150001121685}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 12, "reps_per_sample": 1, "ms": 27.467917010653764}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 13, "reps_per_sample": 1, "ms": 27.073082979768515}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 14, "reps_per_sample": 1, "ms": 27.187875006347895}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 15, "reps_per_sample": 1, "ms": 26.882459002081305}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 16, "reps_per_sample": 1, "ms": 26.98450000025332}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 17, "reps_per_sample": 1, "ms": 27.101540996227413}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 18, "reps_per_sample": 1, "ms": 27.052624966017902}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 19, "reps_per_sample": 1, "ms": 26.418833003845066}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 20, "reps_per_sample": 1, "ms": 26.2693339609541}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 21, "reps_per_sample": 1, "ms": 26.367583021055907}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 22, "reps_per_sample": 1, "ms": 26.188875024672598}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 23, "reps_per_sample": 1, "ms": 26.304375031031668}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 24, "reps_per_sample": 1, "ms": 26.316499977838248}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 25, "reps_per_sample": 1, "ms": 26.264665997587144}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 26, "reps_per_sample": 1, "ms": 26.281624974217266}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 27, "reps_per_sample": 1, "ms": 26.65958396391943}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 28, "reps_per_sample": 1, "ms": 26.352957997005433}
+{"metric": "M8_holder_update", "sut": "S4", "N": 16, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 29, "reps_per_sample": 1, "ms": 26.246124994941056}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 0, "reps_per_sample": 1, "ms": 27.24558301270008}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 1, "reps_per_sample": 1, "ms": 27.2986670024693}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 2, "reps_per_sample": 1, "ms": 27.603416005149484}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 3, "reps_per_sample": 1, "ms": 27.578790963161737}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 4, "reps_per_sample": 1, "ms": 27.446457999758422}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 5, "reps_per_sample": 1, "ms": 27.51291700406}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 6, "reps_per_sample": 1, "ms": 27.38899999530986}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 7, "reps_per_sample": 1, "ms": 27.44429197628051}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 8, "reps_per_sample": 1, "ms": 27.485875005368143}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 9, "reps_per_sample": 1, "ms": 27.596707979682833}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 10, "reps_per_sample": 1, "ms": 27.667334012221545}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 11, "reps_per_sample": 1, "ms": 27.769625012297183}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 12, "reps_per_sample": 1, "ms": 27.568665973376483}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 13, "reps_per_sample": 1, "ms": 27.543292031623423}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 14, "reps_per_sample": 1, "ms": 27.556916989851743}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 15, "reps_per_sample": 1, "ms": 27.73549995617941}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 16, "reps_per_sample": 1, "ms": 27.490333013702184}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 17, "reps_per_sample": 1, "ms": 27.55125000840053}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 18, "reps_per_sample": 1, "ms": 27.53762499196455}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 19, "reps_per_sample": 1, "ms": 27.554500033147633}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 20, "reps_per_sample": 1, "ms": 27.43966702837497}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 21, "reps_per_sample": 1, "ms": 27.455999981611967}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 22, "reps_per_sample": 1, "ms": 27.770209009759128}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 23, "reps_per_sample": 1, "ms": 27.962166001088917}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 24, "reps_per_sample": 1, "ms": 27.431624999735504}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 25, "reps_per_sample": 1, "ms": 27.71745901554823}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 26, "reps_per_sample": 1, "ms": 27.52208401216194}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 27, "reps_per_sample": 1, "ms": 27.646209055092186}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 28, "reps_per_sample": 1, "ms": 27.430416957940906}
+{"metric": "M9_registry_update", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 29, "reps_per_sample": 1, "ms": 27.56916597718373}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 0, "reps_per_sample": 1, "ms": 26.164332986809313}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 1, "reps_per_sample": 1, "ms": 25.84729198133573}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 2, "reps_per_sample": 1, "ms": 25.897958024870604}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 3, "reps_per_sample": 1, "ms": 25.83279204554856}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 4, "reps_per_sample": 1, "ms": 25.869458040688187}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 5, "reps_per_sample": 1, "ms": 25.80583398230374}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 6, "reps_per_sample": 1, "ms": 25.83358302945271}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 7, "reps_per_sample": 1, "ms": 25.94041603151709}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 8, "reps_per_sample": 1, "ms": 26.405249955132604}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 9, "reps_per_sample": 1, "ms": 26.450917008332908}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 10, "reps_per_sample": 1, "ms": 26.180332992225885}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 11, "reps_per_sample": 1, "ms": 26.20712498901412}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 12, "reps_per_sample": 1, "ms": 26.6992500401102}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 13, "reps_per_sample": 1, "ms": 26.197792030870914}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 14, "reps_per_sample": 1, "ms": 26.224749977700412}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 15, "reps_per_sample": 1, "ms": 26.165249990299344}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 16, "reps_per_sample": 1, "ms": 26.212707976810634}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 17, "reps_per_sample": 1, "ms": 26.158374967053533}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 18, "reps_per_sample": 1, "ms": 26.22329199220985}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 19, "reps_per_sample": 1, "ms": 26.095959008671343}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 20, "reps_per_sample": 1, "ms": 26.60616603679955}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 21, "reps_per_sample": 1, "ms": 26.313458976801485}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 22, "reps_per_sample": 1, "ms": 26.20250004110858}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 23, "reps_per_sample": 1, "ms": 26.211416989099234}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 24, "reps_per_sample": 1, "ms": 26.155624946113676}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 25, "reps_per_sample": 1, "ms": 26.18387498660013}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 26, "reps_per_sample": 1, "ms": 26.150416990276426}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 27, "reps_per_sample": 1, "ms": 26.20508405379951}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 28, "reps_per_sample": 1, "ms": 26.786624977830797}
+{"metric": "M9_commit_only", "sut": "S4", "N": 256, "platform": "native (c-kzg)", "run": 29, "reps_per_sample": 1, "ms": 26.142959017306566}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 0, "reps_per_sample": 1, "ms": 26.64250001544133}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 1, "reps_per_sample": 1, "ms": 27.374666999094188}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 2, "reps_per_sample": 1, "ms": 26.64400002686307}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 3, "reps_per_sample": 1, "ms": 26.65837499080226}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 4, "reps_per_sample": 1, "ms": 27.110833034384996}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 5, "reps_per_sample": 1, "ms": 26.778083003591746}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 6, "reps_per_sample": 1, "ms": 26.631167042069137}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 7, "reps_per_sample": 1, "ms": 26.618833013344556}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 8, "reps_per_sample": 1, "ms": 26.563541032373905}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 9, "reps_per_sample": 1, "ms": 26.616540970280766}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 10, "reps_per_sample": 1, "ms": 26.58524998696521}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 11, "reps_per_sample": 1, "ms": 26.61108400207013}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 12, "reps_per_sample": 1, "ms": 26.718791981693357}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 13, "reps_per_sample": 1, "ms": 26.63720800774172}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 14, "reps_per_sample": 1, "ms": 27.21162501256913}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 15, "reps_per_sample": 1, "ms": 26.72745898598805}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 16, "reps_per_sample": 1, "ms": 26.62629197584465}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 17, "reps_per_sample": 1, "ms": 26.675834029447287}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 18, "reps_per_sample": 1, "ms": 26.90320898545906}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 19, "reps_per_sample": 1, "ms": 26.620165968779474}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 20, "reps_per_sample": 1, "ms": 27.442167047411203}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 21, "reps_per_sample": 1, "ms": 26.632791035808623}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 22, "reps_per_sample": 1, "ms": 26.71512501547113}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 23, "reps_per_sample": 1, "ms": 26.645291014574468}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 24, "reps_per_sample": 1, "ms": 26.65679098572582}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 25, "reps_per_sample": 1, "ms": 26.804041990544647}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 26, "reps_per_sample": 1, "ms": 26.73383301589638}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 27, "reps_per_sample": 1, "ms": 26.33629197953269}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 28, "reps_per_sample": 1, "ms": 26.204542024061084}
+{"metric": "M8_holder_update", "sut": "S4", "N": 256, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 29, "reps_per_sample": 1, "ms": 26.24991600168869}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 0, "reps_per_sample": 1, "ms": 27.472291025333107}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 1, "reps_per_sample": 1, "ms": 27.442916994914412}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 2, "reps_per_sample": 1, "ms": 27.458249998744577}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 3, "reps_per_sample": 1, "ms": 27.899042004719377}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 4, "reps_per_sample": 1, "ms": 27.618292020633817}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 5, "reps_per_sample": 1, "ms": 27.516708010807633}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 6, "reps_per_sample": 1, "ms": 27.47941599227488}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 7, "reps_per_sample": 1, "ms": 27.52545801922679}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 8, "reps_per_sample": 1, "ms": 27.535333996638656}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 9, "reps_per_sample": 1, "ms": 27.5248329853639}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 10, "reps_per_sample": 1, "ms": 27.50216703861952}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 11, "reps_per_sample": 1, "ms": 27.489917003549635}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 12, "reps_per_sample": 1, "ms": 27.487500046845526}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 13, "reps_per_sample": 1, "ms": 27.483458979986608}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 14, "reps_per_sample": 1, "ms": 27.59220905136317}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 15, "reps_per_sample": 1, "ms": 27.56504202261567}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 16, "reps_per_sample": 1, "ms": 27.555332984775305}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 17, "reps_per_sample": 1, "ms": 27.431874943431467}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 18, "reps_per_sample": 1, "ms": 27.442249993328005}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 19, "reps_per_sample": 1, "ms": 27.445541985798627}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 20, "reps_per_sample": 1, "ms": 27.41545799653977}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 21, "reps_per_sample": 1, "ms": 27.674000011757016}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 22, "reps_per_sample": 1, "ms": 27.473790978547186}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 23, "reps_per_sample": 1, "ms": 27.57837501121685}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 24, "reps_per_sample": 1, "ms": 27.54516596905887}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 25, "reps_per_sample": 1, "ms": 27.64400001615286}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 26, "reps_per_sample": 1, "ms": 27.846457960549742}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 27, "reps_per_sample": 1, "ms": 27.76024997001514}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 28, "reps_per_sample": 1, "ms": 27.70508301910013}
+{"metric": "M9_registry_update", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 29, "reps_per_sample": 1, "ms": 27.679416991304606}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 0, "reps_per_sample": 1, "ms": 26.108541002031416}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 1, "reps_per_sample": 1, "ms": 26.24283399200067}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 2, "reps_per_sample": 1, "ms": 26.466584007721394}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 3, "reps_per_sample": 1, "ms": 26.150249992497265}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 4, "reps_per_sample": 1, "ms": 26.139167021028697}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 5, "reps_per_sample": 1, "ms": 26.117917033843696}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 6, "reps_per_sample": 1, "ms": 25.925124995410442}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 7, "reps_per_sample": 1, "ms": 26.122165960259736}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 8, "reps_per_sample": 1, "ms": 26.14224998978898}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 9, "reps_per_sample": 1, "ms": 26.089166989549994}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 10, "reps_per_sample": 1, "ms": 26.082583994138986}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 11, "reps_per_sample": 1, "ms": 26.10054099932313}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 12, "reps_per_sample": 1, "ms": 26.09308302635327}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 13, "reps_per_sample": 1, "ms": 26.15679200971499}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 14, "reps_per_sample": 1, "ms": 25.968290981836617}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 15, "reps_per_sample": 1, "ms": 25.953167001716793}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 16, "reps_per_sample": 1, "ms": 25.939624989405274}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 17, "reps_per_sample": 1, "ms": 26.00349998101592}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 18, "reps_per_sample": 1, "ms": 26.02458297042176}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 19, "reps_per_sample": 1, "ms": 25.971708993893117}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 20, "reps_per_sample": 1, "ms": 25.887124997098}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 21, "reps_per_sample": 1, "ms": 26.103416981641203}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 22, "reps_per_sample": 1, "ms": 25.997999997343868}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 23, "reps_per_sample": 1, "ms": 25.952417054213583}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 24, "reps_per_sample": 1, "ms": 25.906957976985723}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 25, "reps_per_sample": 1, "ms": 25.829582998994738}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 26, "reps_per_sample": 1, "ms": 25.822666008025408}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 27, "reps_per_sample": 1, "ms": 25.994166964665055}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 28, "reps_per_sample": 1, "ms": 25.91441699769348}
+{"metric": "M9_commit_only", "sut": "S4", "N": 1024, "platform": "native (c-kzg)", "run": 29, "reps_per_sample": 1, "ms": 25.95154201844707}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 0, "reps_per_sample": 1, "ms": 26.377584028523415}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 1, "reps_per_sample": 1, "ms": 26.40783303650096}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 2, "reps_per_sample": 1, "ms": 26.390000013634562}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 3, "reps_per_sample": 1, "ms": 26.331584027502686}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 4, "reps_per_sample": 1, "ms": 26.329082960728556}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 5, "reps_per_sample": 1, "ms": 26.25229104887694}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 6, "reps_per_sample": 1, "ms": 26.163790957070887}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 7, "reps_per_sample": 1, "ms": 26.31929103517905}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 8, "reps_per_sample": 1, "ms": 26.547750050667673}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 9, "reps_per_sample": 1, "ms": 26.523249980527908}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 10, "reps_per_sample": 1, "ms": 26.49770799325779}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 11, "reps_per_sample": 1, "ms": 26.67795802699402}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 12, "reps_per_sample": 1, "ms": 26.6372500336729}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 13, "reps_per_sample": 1, "ms": 26.597500022035092}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 14, "reps_per_sample": 1, "ms": 26.584082981571555}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 15, "reps_per_sample": 1, "ms": 26.485249982215464}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 16, "reps_per_sample": 1, "ms": 26.436874992214143}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 17, "reps_per_sample": 1, "ms": 26.366000005509704}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 18, "reps_per_sample": 1, "ms": 26.336333015933633}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 19, "reps_per_sample": 1, "ms": 26.358541974332184}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 20, "reps_per_sample": 1, "ms": 26.305749954190105}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 21, "reps_per_sample": 1, "ms": 26.346582977566868}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 22, "reps_per_sample": 1, "ms": 26.34016697993502}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 23, "reps_per_sample": 1, "ms": 26.3686670223251}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 24, "reps_per_sample": 1, "ms": 26.301083038561046}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 25, "reps_per_sample": 1, "ms": 26.394749991595745}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 26, "reps_per_sample": 1, "ms": 26.442583999596536}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 27, "reps_per_sample": 1, "ms": 26.544750027824193}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 28, "reps_per_sample": 1, "ms": 26.448708027601242}
+{"metric": "M8_holder_update", "sut": "S4", "N": 1024, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 29, "reps_per_sample": 1, "ms": 26.52333304286003}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 0, "reps_per_sample": 1, "ms": 27.489124971907586}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 1, "reps_per_sample": 1, "ms": 27.543542033527046}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 2, "reps_per_sample": 1, "ms": 27.808208018541336}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 3, "reps_per_sample": 1, "ms": 27.653708995785564}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 4, "reps_per_sample": 1, "ms": 27.867834025528282}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 5, "reps_per_sample": 1, "ms": 27.672083000652492}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 6, "reps_per_sample": 1, "ms": 27.540375012904406}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 7, "reps_per_sample": 1, "ms": 27.721500024199486}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 8, "reps_per_sample": 1, "ms": 27.534082997590303}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 9, "reps_per_sample": 1, "ms": 27.5669579859823}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 10, "reps_per_sample": 1, "ms": 27.523124997969717}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 11, "reps_per_sample": 1, "ms": 27.4657909758389}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 12, "reps_per_sample": 1, "ms": 27.385916968341917}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 13, "reps_per_sample": 1, "ms": 27.51595905283466}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 14, "reps_per_sample": 1, "ms": 27.40333299152553}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 15, "reps_per_sample": 1, "ms": 27.392916032113135}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 16, "reps_per_sample": 1, "ms": 27.357540966477245}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 17, "reps_per_sample": 1, "ms": 27.43120800005272}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 18, "reps_per_sample": 1, "ms": 27.427082997746766}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 19, "reps_per_sample": 1, "ms": 27.444916020613164}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 20, "reps_per_sample": 1, "ms": 27.37741597229615}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 21, "reps_per_sample": 1, "ms": 27.423915977124125}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 22, "reps_per_sample": 1, "ms": 27.455999981611967}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 23, "reps_per_sample": 1, "ms": 27.632208017166704}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 24, "reps_per_sample": 1, "ms": 27.77366602094844}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 25, "reps_per_sample": 1, "ms": 27.423291990999132}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 26, "reps_per_sample": 1, "ms": 27.51295897178352}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 27, "reps_per_sample": 1, "ms": 27.427459019236267}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 28, "reps_per_sample": 1, "ms": 27.57850004127249}
+{"metric": "M9_registry_update", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 29, "reps_per_sample": 1, "ms": 27.767374995164573}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 0, "reps_per_sample": 1, "ms": 25.83154203603044}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 1, "reps_per_sample": 1, "ms": 25.832958053797483}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 2, "reps_per_sample": 1, "ms": 25.812084029894322}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 3, "reps_per_sample": 1, "ms": 25.776499998755753}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 4, "reps_per_sample": 1, "ms": 25.79583303304389}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 5, "reps_per_sample": 1, "ms": 25.746250001247972}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 6, "reps_per_sample": 1, "ms": 25.76633298303932}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 7, "reps_per_sample": 1, "ms": 25.81958402879536}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 8, "reps_per_sample": 1, "ms": 25.813874963205308}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 9, "reps_per_sample": 1, "ms": 25.75508301379159}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 10, "reps_per_sample": 1, "ms": 25.842332979664207}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 11, "reps_per_sample": 1, "ms": 25.818292051553726}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 12, "reps_per_sample": 1, "ms": 25.80954204313457}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 13, "reps_per_sample": 1, "ms": 26.039166026748717}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 14, "reps_per_sample": 1, "ms": 25.868333992548287}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 15, "reps_per_sample": 1, "ms": 25.825291988439858}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 16, "reps_per_sample": 1, "ms": 25.790958025027066}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 17, "reps_per_sample": 1, "ms": 25.827917037531734}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 18, "reps_per_sample": 1, "ms": 25.844625022727996}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 19, "reps_per_sample": 1, "ms": 26.084708981215954}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 20, "reps_per_sample": 1, "ms": 25.902042048983276}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 21, "reps_per_sample": 1, "ms": 25.832791987340897}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 22, "reps_per_sample": 1, "ms": 25.84220899734646}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 23, "reps_per_sample": 1, "ms": 25.818208989221603}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 24, "reps_per_sample": 1, "ms": 25.78816603636369}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 25, "reps_per_sample": 1, "ms": 25.765291997231543}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 26, "reps_per_sample": 1, "ms": 25.82591597456485}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 27, "reps_per_sample": 1, "ms": 25.786667014472187}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 28, "reps_per_sample": 1, "ms": 25.802874995861202}
+{"metric": "M9_commit_only", "sut": "S4", "N": 4094, "platform": "native (c-kzg)", "run": 29, "reps_per_sample": 1, "ms": 25.807166995946318}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 0, "reps_per_sample": 1, "ms": 26.292958005797118}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 1, "reps_per_sample": 1, "ms": 26.32954198634252}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 2, "reps_per_sample": 1, "ms": 26.26012498512864}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 3, "reps_per_sample": 1, "ms": 26.247542002238333}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 4, "reps_per_sample": 1, "ms": 26.24241600278765}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 5, "reps_per_sample": 1, "ms": 26.23224997660145}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 6, "reps_per_sample": 1, "ms": 26.37116698315367}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 7, "reps_per_sample": 1, "ms": 26.616749993991107}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 8, "reps_per_sample": 1, "ms": 26.38741600094363}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 9, "reps_per_sample": 1, "ms": 26.210000040009618}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 10, "reps_per_sample": 1, "ms": 26.263208012096584}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 11, "reps_per_sample": 1, "ms": 26.378166978247464}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 12, "reps_per_sample": 1, "ms": 26.205291971564293}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 13, "reps_per_sample": 1, "ms": 26.338875002693385}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 14, "reps_per_sample": 1, "ms": 26.230374991428107}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 15, "reps_per_sample": 1, "ms": 26.218999992124736}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 16, "reps_per_sample": 1, "ms": 26.241499988827854}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 17, "reps_per_sample": 1, "ms": 26.277708006091416}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 18, "reps_per_sample": 1, "ms": 26.22395899379626}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 19, "reps_per_sample": 1, "ms": 26.256874960381538}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 20, "reps_per_sample": 1, "ms": 26.181875029578805}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 21, "reps_per_sample": 1, "ms": 26.241417042911053}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 22, "reps_per_sample": 1, "ms": 26.19379200041294}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 23, "reps_per_sample": 1, "ms": 26.342042023316026}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 24, "reps_per_sample": 1, "ms": 26.16733399918303}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 25, "reps_per_sample": 1, "ms": 26.40995802357793}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 26, "reps_per_sample": 1, "ms": 26.674665976315737}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 27, "reps_per_sample": 1, "ms": 26.167457981500775}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 28, "reps_per_sample": 1, "ms": 26.343834004364908}
+{"metric": "M8_holder_update", "sut": "S4", "N": 4094, "mode": "full_recompute_from_evals", "platform": "native (c-kzg)", "run": 29, "reps_per_sample": 1, "ms": 26.288082997780293}
